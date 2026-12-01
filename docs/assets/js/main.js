@@ -49,43 +49,72 @@ function initMobileMenu() {
         document.body.style.overflow = isExpanded ? '' : 'hidden';
     });
 
-    // Close menu when clicking on a link
+    // Desktop flyout viewport overflow guard
+    const submenuParents = navMenu.querySelectorAll('.dropdown-item.has-submenu');
+    submenuParents.forEach(item => {
+        const checkBounds = () => {
+            if (window.innerWidth <= 768) return;
+            const submenu = item.querySelector(':scope > .dropdown-submenu');
+            if (!submenu) return;
+            item.classList.remove('submenu-left');
+            const rect = submenu.getBoundingClientRect();
+            if (rect.right > window.innerWidth - 16) {
+                item.classList.add('submenu-left');
+            }
+        };
+        item.addEventListener('mouseenter', checkBounds);
+        item.addEventListener('focusin', checkBounds);
+    });
+
+    // Close menu or expand nested dropdowns when clicking on a link
     const navLinks = navMenu.querySelectorAll('a');
     navLinks.forEach(link => {
         link.addEventListener('click', (e) => {
             const parent = link.parentElement;
-            
-            // If this is a dropdown toggle, handle mobile expansion
+            const isMobile = window.innerWidth <= 768;
+
+            // Handle nested submenu toggles on mobile
+            if (isMobile && parent && parent.classList.contains('has-submenu')) {
+                const isSubExpanded = parent.classList.contains('submenu-expanded');
+                if (!isSubExpanded) {
+                    e.preventDefault();
+                    const siblingSubmenus = parent.parentElement.querySelectorAll(':scope > .dropdown-item.has-submenu');
+                    siblingSubmenus.forEach(item => item.classList.remove('submenu-expanded'));
+                    parent.classList.add('submenu-expanded');
+                    return;
+                }
+            }
+
+            // If this is a top-level dropdown toggle, handle mobile expansion
             if (parent && parent.classList.contains('dropdown')) {
-                const dropdownMenu = parent.querySelector('.dropdown-menu');
-                if (dropdownMenu) {
-                    // Check if we are on mobile view
-                    const isMobile = window.innerWidth <= 768;
+                const dropdownMenu = parent.querySelector(':scope > .dropdown-menu');
+                if (dropdownMenu && isMobile) {
+                    const isExpanded = parent.classList.contains('mobile-expanded');
                     
-                    if (isMobile) {
-                        const isExpanded = parent.classList.contains('mobile-expanded');
+                    if (!isExpanded) {
+                        // First click on mobile: prevent navigation and open dropdown
+                        e.preventDefault();
                         
-                        if (!isExpanded) {
-                            // First click on mobile: prevent navigation and open dropdown
-                            e.preventDefault();
-                            
-                            // Reset all other dropdowns
-                            navMenu.querySelectorAll('.nav-item.dropdown').forEach(item => {
-                                item.classList.remove('mobile-expanded');
-                            });
-                            
-                            parent.classList.add('mobile-expanded');
-                            return; // Stop here, don't close mobile menu
-                        }
-                        // Second click: let it navigate natively!
+                        // Reset all other dropdowns
+                        navMenu.querySelectorAll('.nav-item.dropdown').forEach(item => {
+                            item.classList.remove('mobile-expanded');
+                        });
+                        
+                        parent.classList.add('mobile-expanded');
+                        return; // Stop here, don't close mobile menu
                     }
+                    // Second click: let it navigate natively (unless href="#")
+                    if (link.getAttribute('href') === '#') {
+                        e.preventDefault();
+                        parent.classList.remove('mobile-expanded');
+                    }
+                    return;
                 }
-                
-                // If desktop, or mobile second click: let navigation happen.
-                // We just need to ensure we don't close the mobile menu immediately if it was just a desktop click
-                if (isMobile) {
-                    return; // Don't close mobile menu if they are navigating
-                }
+            }
+
+            if (link.getAttribute('href') === '#') {
+                e.preventDefault();
+                return;
             }
 
             navToggle.classList.remove('active');

@@ -74,12 +74,15 @@ collections:
     extension: "md"
     create: true
     i18n: true
-    nested: { depth: 4 }
+    nested: { depth: 4, subfolders: true }
     meta: { path: { widget: string, label: 'Path', index_file: 'index' } }
     fields: &page_fields
       - {label: "Layout", name: "layout", widget: "string", default: "layouts/page.njk", i18n: duplicate}
       - {label: "Title", name: "title", widget: "string", i18n: true}
-      - {label: "Body", name: "body", widget: "markdown", i18n: true}
+      - {label: "Description", name: "description", widget: "text", required: false, i18n: true}
+      - {label: "Cover Image", name: "image", widget: "image", required: false, i18n: duplicate}
+      - {label: "Hero Image", name: "heroImage", widget: "image", required: false, i18n: duplicate}
+      - {label: "Body", name: "body", widget: "markdown", required: false, i18n: true}
       - label: "Zigzag Sections"
         name: "sections"
         widget: "list"
@@ -108,11 +111,12 @@ collections:
     extension: "md"
     create: true
     i18n: true
-    nested: { depth: 4 }
+    nested: { depth: 4, subfolders: true }
     meta: { path: { widget: string, label: 'Path', index_file: 'index' } }
     fields:
       - {label: "Layout", name: "layout", widget: "string", default: "layouts/page.njk", i18n: duplicate}
       - {label: "Title", name: "title", widget: "string", i18n: true}
+      - {label: "Cover Image", name: "image", widget: "image", required: false, i18n: duplicate}
       - {label: "Hero Image", name: "heroImage", widget: "image", required: false, i18n: duplicate}
       - {label: "Description", name: "description", widget: "text", required: false, i18n: true}
       - {label: "Body", name: "body", widget: "markdown", required: false, i18n: true}
@@ -144,14 +148,16 @@ collections:
     extension: "md"
     create: true
     i18n: true
-    nested: { depth: 4 }
+    nested: { depth: 4, subfolders: true }
     meta: { path: { widget: string, label: 'Path', index_file: 'index' } }
     fields:
       - {label: "Layout", name: "layout", widget: "string", default: "layouts/project.njk", i18n: duplicate}
       - {label: "Title", name: "title", widget: "string", i18n: true}
+      - {label: "Tag", name: "tag", widget: "string", required: false, i18n: true}
       - {label: "Client", name: "client", widget: "string", required: false, i18n: duplicate}
       - {label: "Location", name: "location", widget: "string", required: false, i18n: true}
       - {label: "Technology", name: "technology", widget: "string", required: false, i18n: duplicate}
+      - {label: "Cover Image", name: "image", widget: "image", required: false, i18n: duplicate}
       - {label: "Hero Image", name: "heroImage", widget: "image", required: false, i18n: duplicate}
       - {label: "Description", name: "description", widget: "text", required: false, i18n: true}
       - {label: "Body", name: "body", widget: "markdown", required: false, i18n: true}
@@ -191,7 +197,7 @@ collections:
     extension: "md"
     create: true
     i18n: true
-    nested: { depth: 2 }
+    nested: { depth: 2, subfolders: true }
     meta: { path: { widget: string, label: 'Path', index_file: 'index' } }
     fields:
       - {label: "Layout", name: "layout", widget: "hidden", default: "layouts/page.njk", i18n: duplicate}
@@ -207,6 +213,7 @@ collections:
     extension: "md"
     create: true
     i18n: true
+    filter: { field: "layout", value: "layouts/post.njk" }
     fields:
       - {label: "Layout", name: "layout", widget: "hidden", default: "layouts/post.njk", i18n: duplicate}
       - {label: "Title", name: "title", widget: "string", i18n: true}
