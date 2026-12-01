@@ -3,13 +3,16 @@ permalink: /search.json
 eleventyExcludeFromCollections: true
 ---
 [
+{%- set isFirst = true -%}
 {%- for item in collections.all %}
-  {%- if item.url and item.data.title and item.url != '/search.json' and item.url != '/404.html' %}
+  {%- if item.url and item.data.title and item.url != '/search.json' and item.url != '/404.html' -%}
+    {%- if not isFirst %},{% endif -%}
+    {%- set isFirst = false %}
   {
     "title": {{ item.data.title | dump | safe }},
     "url": {{ item.url | dump | safe }},
     "content": {{ (item.templateContent | excerpt(400)) | dump | safe }}
-  }{% if not loop.last %},{% endif %}
+  }
   {%- endif %}
 {%- endfor %}
 ]
