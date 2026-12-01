@@ -1,7 +1,7 @@
 ---
 layout: layouts/service.njk
 path: ''
-title: Advanced Weather Radar System
+title: Sistem Radar Cuaca Canggih
 description: ''
 image: /assets/images/Radar_IMG0223.webp
 heroImage: /assets/images/Desain tanpa judul (5).png

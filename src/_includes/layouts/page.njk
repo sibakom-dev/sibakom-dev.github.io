@@ -1,21 +1,100 @@
 ---
 layout: layouts/base.njk
 ---
-{% if heroImage %}
+{% set current_lang = page.lang | default("en") %}
+{% set banner_img = heroImage | default(image, true) %}
+{% if banner_img %}
 <div class="hero-banner" style="width: 100%; height: 40vh; min-height: 300px; max-height: 500px; overflow: hidden; position: relative; margin-top: 80px;">
-    <img src="{{ heroImage }}" alt="{{ title }}" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+    <img src="{{ banner_img }}" alt="{{ title }}" style="width: 100%; height: 100%; object-fit: cover; display: block;">
 </div>
 {% endif %}
 
-<section class="section" style="{% if not heroImage %}padding-top: 120px;{% else %}padding-top: var(--spacing-xl);{% endif %} min-height: 50vh;">
+<section class="section" style="{% if not banner_img %}padding-top: 120px;{% else %}padding-top: var(--spacing-xl);{% endif %} min-height: 50vh;">
     <div class="container">
         <div class="section-header text-center">
             {% if subtitle %}<span class="section-subtitle">{{ subtitle }}</span>{% endif %}
             <h1 class="section-title" style="margin-bottom: var(--spacing-md);">{{ title }}</h1>
-        </div>
-        <div class="page-content" style="font-size: var(--fs-md); line-height: var(--lh-relaxed); color: var(--color-text);">
-            {{ content | safe }}
+            {% if description %}
+            <p class="section-desc" style="max-width: 720px; margin-inline: auto;">{{ description }}</p>
+            {% endif %}
         </div>
 
+        {% if content %}
+        <div class="page-content" style="font-size: var(--fs-md); line-height: var(--lh-relaxed); color: var(--color-text); max-width: 920px; margin-inline: auto;">
+            {{ content | safe }}
+        </div>
+        {% endif %}
+
+        {% if sections and sections.length > 0 %}
+        <div style="margin-top: var(--spacing-xl);">
+            {% for sec in sections %}
+            <div class="zigzag-section{% if sec.reverse %} reverse{% endif %}" style="margin-top: {% if loop.first %}0{% else %}var(--spacing-xl){% endif %};">
+                <div class="zigzag-text">
+                    <h3>{{ sec.title }}</h3>
+                    {{ sec.text | safe }}
+                    {% if sec.link %}
+                    <div style="margin-top: var(--spacing-md);">
+                        <a href="{{ sec.link | locale_url }}" class="btn btn-secondary">{{ sec.link_text | default('Learn More') }}</a>
+                    </div>
+                    {% endif %}
+                </div>
+                {% if sec.image %}
+                <div class="zigzag-image">
+                    <img src="{{ sec.image }}" alt="{{ sec.title }}">
+                </div>
+                {% endif %}
+            </div>
+            {% endfor %}
+        </div>
+        {% endif %}
+
+        {% if grid_cards and grid_cards.length > 0 %}
+        <div class="grid grid-3 gap-md" style="margin-top: var(--spacing-xl);">
+            {% for card in grid_cards %}
+            <a href="{{ card.link | default('#') | locale_url }}" class="project-card" style="text-decoration: none; color: inherit;">
+                <div class="project-img-wrapper">
+                    {% if card.tag %}<span class="project-tag">{{ card.tag }}</span>{% endif %}
+                    <img src="{{ card.image | default('/assets/images/placeholder.jpg', true) }}" alt="{{ card.title }}" class="project-img">
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">{{ card.title }}</h3>
+                    <p class="project-desc">{{ card.description }}</p>
+                </div>
+            </a>
+            {% endfor %}
+        </div>
+        {% endif %}
+
+        {% set child_pages = collections.all | getDirectChildren(page.url) %}
+        {% if child_pages | length > 0 %}
+        {% if current_lang == 'id' %}
+            {% set sub_heading = "Jelajahi Solusi & Topik Terkait" %}
+            {% set sub_cta = "Pelajari Selengkapnya" %}
+        {% elif current_lang == 'fr' %}
+            {% set sub_heading = "Explorer les Solutions Associées" %}
+            {% set sub_cta = "En Savoir Plus" %}
+        {% else %}
+            {% set sub_heading = "Explore Related Solutions" %}
+            {% set sub_cta = "Learn More" %}
+        {% endif %}
+        <div style="margin-top: var(--spacing-2xl); padding-top: var(--spacing-xl); border-top: 1px solid var(--color-border);">
+            <h2 class="section-title text-center" style="font-size: var(--fs-2xl); margin-bottom: var(--spacing-lg);">{{ sub_heading }}</h2>
+            <div class="grid grid-3 gap-md">
+                {% for item in child_pages %}
+                <a href="{{ item.url }}" class="project-card" style="text-decoration: none; color: inherit;">
+                    <div class="project-img-wrapper">
+                        {% if item.data.tag %}<span class="project-tag">{{ item.data.tag }}</span>{% endif %}
+                        <img src="{{ item.data.image | default(item.data.heroImage, true) | default('/assets/images/placeholder.jpg', true) }}" alt="{{ item.data.title }}" class="project-img">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">{{ item.data.title }}</h3>
+                        <p class="project-desc">{{ item.data.description | default(item.templateContent | excerpt(120), true) }}</p>
+                        <span class="project-link">{{ sub_cta }} <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
+                    </div>
+                </a>
+                {% endfor %}
+            </div>
+        </div>
+        {% endif %}
     </div>
 </section>

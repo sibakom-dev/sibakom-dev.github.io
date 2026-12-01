@@ -7,30 +7,30 @@ image: /assets/images/Radar_IMG0223.webp
 heroImage: /assets/images/Desain tanpa judul (5).png
 ---
 
-### Solusi Radar Cuaca
+### Weather Radar Solutions
 
-Solusi radar cuaca kami menyediakan perangkat utama untuk deteksi peringatan dini, estimasi presipitasi kuantitatif (_Quantitative Precipitation Estimation_ / QPE), dan pelacakan sel badai di seluruh wilayah kepulauan. Dirancang untuk bertahan di lingkungan tropis yang kompleks, sistem ini menggabungkan keahlian teknis lokal SIBAKOM dengan standar industri terkemuka dari Baron Weather. Kami menghadirkan kualitas data tanpa kompromi dan visibilitas atmosfer secara _real-time_ untuk mengamankan infrastruktur nasional dan melindungi masyarakat.
+Our weather radar solutions provide essential tools for early warning detection, Quantitative Precipitation Estimation (QPE), and storm cell tracking across archipelagic territories. Engineered to withstand complex tropical environments, these systems combine SIBAKOM’s local technical expertise with industry-leading standards from Baron Weather. We deliver uncompromising data quality and real-time atmospheric visibility to safeguard national infrastructure and protect communities.
 
-#### Presisi Polarisasi-Ganda (_Dual-Polarization_)
+#### Dual-Polarization Precision
 
-Dengan memancarkan pulsa horizontal dan vertikal, sistem kami secara akurat memetakan geometri 3D presipitasi yang sebenarnya, menetapkan standar baru untuk pengawasan cuaca tropis.
+By transmitting both horizontal and vertical pulses, our systems accurately map the true 3D geometry of precipitation, setting a new standard for tropical weather surveillance.
 
-- **Diferensiasi Instan:** Mampu membedakan secara langsung antara hujan lebat, hujan es yang merusak, dan serpihan non-meteorologi.
-- **Akurasi QPE Meningkat:** Peningkatan estimasi presipitasi kuantitatif untuk mendukung manajemen air dan pertanian yang berketahanan iklim.
-- **Peringatan Dini Maksimal:** Menyediakan waktu tunggu (_lead time_) maksimal untuk mitigasi bahaya hidrometeorologi seperti banjir besar dan tanah longsor.
+- **Instant Differentiation:** Capable of distinguishing directly between heavy rainfall, damaging hail, and non-meteorological debris.
+- **Enhanced QPE Accuracy:** Improved quantitative precipitation estimation to support climate-resilient water management and agriculture.
+- **Maximum Early Warning:** Provides maximum lead time for mitigating hydrometeorological hazards such as major floods and landslides.
 
-#### Mesin Penekan _Clutter_ Canggih (_Advanced Clutter Suppression Engine_)
+#### Advanced Clutter Suppression Engine
 
-Menavigasi topografi Indonesia yang kompleks membutuhkan pemrosesan sinyal yang unggul. Sistem kami menggunakan teknologi eksklusif seperti Baron ClearScan™ dan CLEAN-AP untuk menyaring gangguan secara dinamis.
+Navigating Indonesia’s complex topography requires superior signal processing. Our systems utilize proprietary technologies such as Baron ClearScan™ and CLEAN-AP to dynamically filter out interference.
 
-- **Penyaringan Otomatis:** Menyaring _ground clutter_ (derau permukaan) akibat vegetasi tropis yang lebat, medan pegunungan, dan struktur perkotaan secara otomatis.
-- **Proses Real-Time Tanpa Data Hilang:** Penyaringan dinamis secara langsung menghasilkan tampilan meteorologi yang jelas dan tanpa kompromi tanpa mengorbankan keutuhan data.
-- **Pelacakan Optimal:** Mengoptimalkan pelacakan sel badai dan deteksi lapisan batas di berbagai lanskap yang menantang.
+- **Automated Filtering:** Automatically filters out ground clutter caused by dense tropical vegetation, mountainous terrain, and urban structures.
+- **Real-Time Processing Without Data Loss:** Live dynamic filtering produces clean, uncompromising meteorological displays without sacrificing data integrity.
+- **Optimal Tracking:** Optimizes storm cell tracking and boundary-layer detection across challenging landscapes.
 
-#### Konfigurasi Radar yang Dioptimalkan
+#### Optimized Radar Configurations
 
-Dirancang untuk memenuhi kebutuhan misi yang tepat di kepulauan tropis kita, SIBAKOM menerapkan sistem radar kustom yang disesuaikan dengan kebutuhan lingkungan dan infrastruktur yang spesifik.
+Designed to meet exact mission requirements across our tropical archipelago, SIBAKOM deploys custom radar systems tailored to specific environmental and infrastructure needs.
 
-- **Radar S-Band:** Dilengkapi pemancar berdaya tinggi (hingga 1 megawatt) yang mampu menembus hujan lebat lokal tanpa mengalami pelemahan sinyal (atenuasi).
-- **Radar C-Band:** Memberikan keseimbangan optimal antara jejak infrastruktur dan efisiensi biaya untuk pelacakan regional yang komprehensif di tingkat nasional.
-- **Radar X-Band:** Menghasilkan citra beresolusi tinggi yang sangat terperinci untuk mengisi area buta (_blind spot_) kritis di daerah metropolitan yang padat dan zona industri penting.
+- **S-Band Radar:** Equipped with high-power transmitters (up to 1 megawatt) capable of penetrating intense local tropical rainfall without signal attenuation.
+- **C-Band Radar:** Delivers an optimal balance between infrastructure footprint and cost efficiency for comprehensive regional tracking at the national level.
+- **X-Band Radar:** Generates ultra-detailed, high-resolution imagery to fill critical blind spots across dense metropolitan areas and key industrial zones.

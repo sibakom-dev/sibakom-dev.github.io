@@ -4,7 +4,8 @@
   "description": "",
   "main": ".eleventy.js",
   "scripts": {
-    "start": "eleventy --serve",
+    "dev": "node server.js",
+    "start": "node server.js",
     "build": "eleventy",
     "deploy": "eleventy && gh-pages -d _site"
   },
@@ -25,6 +26,7 @@
     "gh-pages": "^6.3.0"
   },
   "dependencies": {
+    "express": "^5.3.0",
     "gray-matter": "^4.0.3",
     "translate": "^3.0.1"
   }

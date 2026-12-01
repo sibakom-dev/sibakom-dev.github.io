@@ -1,15 +1,12 @@
 ---
 layout: layouts/service.njk
 path: ''
-title: Capacity Building
+title: Peningkatan Kapasitas (Capacity Building)
 description: ''
 image: /assets/images/WhatsApp Image 2026-06-14 at 20.52.09.jpeg
 heroImage: /assets/images/Desain tanpa judul (4).png
 ---
 
-Berikut adalah terjemahan teks tersebut ke dalam bahasa Indonesia dan bahasa Prancis yang baik, benar, dan profesional untuk kebutuhan materi pemasaran korporat atau profil layanan.
-
-## Versi Bahasa Indonesia
 
 ### Menjembatani Teknologi Canggih dengan Keahlian Manusia: Peningkatan Kapasitas Unggulan SIBAKOM
 

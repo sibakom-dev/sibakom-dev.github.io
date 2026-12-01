@@ -18,32 +18,52 @@ layout: layouts/base.njk
                 </div>
             </div>
             
+            {% set current_lang = page.lang | default("en") %}
+            {% if current_lang == 'id' %}
+                {% set lbl_details = "Detail Layanan" %}
+                {% set lbl_client = "Klien" %}
+                {% set lbl_location = "Lokasi" %}
+                {% set lbl_tech = "Teknologi yang Digunakan" %}
+                {% set lbl_consult = "Konsultasi dengan Kami" %}
+            {% elif current_lang == 'fr' %}
+                {% set lbl_details = "Détails du Service" %}
+                {% set lbl_client = "Client" %}
+                {% set lbl_location = "Localisation" %}
+                {% set lbl_tech = "Technologie Utilisée" %}
+                {% set lbl_consult = "Nous Consulter" %}
+            {% else %}
+                {% set lbl_details = "Service Details" %}
+                {% set lbl_client = "Client" %}
+                {% set lbl_location = "Location" %}
+                {% set lbl_tech = "Technology Used" %}
+                {% set lbl_consult = "Consult With Us" %}
+            {% endif %}
             <div class="project-sidebar" style="background-color: var(--color-surface); padding: var(--spacing-md); border-radius: var(--radius-md); box-shadow: var(--shadow-sm); height: fit-content;">
-                <h3 style="margin-bottom: var(--spacing-sm); color: var(--color-primary); border-bottom: 2px solid var(--color-primary-light); padding-bottom: 8px;">Service Details</h3>
+                <h3 style="margin-bottom: var(--spacing-sm); color: var(--color-primary); border-bottom: 2px solid var(--color-primary-light); padding-bottom: 8px;">{{ lbl_details }}</h3>
                 
                 {% if client %}
                 <div style="margin-bottom: var(--spacing-sm);">
-                    <strong style="color: var(--color-text-light); font-size: var(--fs-sm); text-transform: uppercase;">Client</strong>
+                    <strong style="color: var(--color-text-light); font-size: var(--fs-sm); text-transform: uppercase;">{{ lbl_client }}</strong>
                     <p style="font-weight: 500;">{{ client }}</p>
                 </div>
                 {% endif %}
                 
                 {% if location %}
                 <div style="margin-bottom: var(--spacing-sm);">
-                    <strong style="color: var(--color-text-light); font-size: var(--fs-sm); text-transform: uppercase;">Location</strong>
+                    <strong style="color: var(--color-text-light); font-size: var(--fs-sm); text-transform: uppercase;">{{ lbl_location }}</strong>
                     <p style="font-weight: 500;">{{ location }}</p>
                 </div>
                 {% endif %}
 
                 {% if technology %}
                 <div style="margin-bottom: var(--spacing-sm);">
-                    <strong style="color: var(--color-text-light); font-size: var(--fs-sm); text-transform: uppercase;">Technology Used</strong>
+                    <strong style="color: var(--color-text-light); font-size: var(--fs-sm); text-transform: uppercase;">{{ lbl_tech }}</strong>
                     <p style="font-weight: 500;">{{ technology }}</p>
                 </div>
                 {% endif %}
 
                 <div style="margin-top: var(--spacing-md);">
-                    <a href="{{ '/contact/' | locale_url }}" class="btn btn-primary" style="width: 100%; text-align: center;">Consult With Us</a>
+                    <a href="{{ '/contact/' | locale_url }}" class="btn btn-primary" style="width: 100%; text-align: center;">{{ lbl_consult }}</a>
                 </div>
             </div>
         </div>

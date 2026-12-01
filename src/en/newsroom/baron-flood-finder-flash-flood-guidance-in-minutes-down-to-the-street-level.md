@@ -1,4 +1,5 @@
 ---
+layout: layouts/post.njk
 title: 'Baron Flood Finder: Flash Flood Guidance in Minutes, Down to the Street Level'
 writer: NNF
 date: 2026-10-22T11:20:00

@@ -1,0 +1,93 @@
+---
+layout: layouts/base.njk
+---
+{% set current_lang = page.lang | default("en") %}
+{% if current_lang == 'id' %}
+    {% set search_placeholder = "Apa yang sedang Anda cari?" %}
+    {% set search_hint = "Ketik kata kunci di atas untuk mencari layanan, proyek, dan berita kami." %}
+    {% set search_empty = "Tidak ada hasil untuk" %}
+{% elif current_lang == 'fr' %}
+    {% set search_placeholder = "Que recherchez-vous ?" %}
+    {% set search_hint = "Tapez un mot-clé ci-dessus pour rechercher dans nos services, projets et actualités." %}
+    {% set search_empty = "Aucun résultat trouvé pour" %}
+{% else %}
+    {% set search_placeholder = "What are you looking for?" %}
+    {% set search_hint = "Type a keyword above to search across our services, projects, and newsroom articles." %}
+    {% set search_empty = "No results found for" %}
+{% endif %}
+
+<section class="section" style="padding-top: 120px; min-height: 60vh;">
+    <div class="container">
+        <div class="section-header text-center">
+            <h1 class="section-title" style="margin-bottom: var(--spacing-md);">{{ title }}</h1>
+        </div>
+
+        <div style="max-width: 800px; margin: 0 auto; padding-top: var(--spacing-md);">
+            <div style="position: relative; margin-bottom: var(--spacing-lg);">
+                <input type="text" id="search-input" placeholder="{{ search_placeholder }}"
+                    style="width: 100%; padding: 18px 24px; padding-left: 56px; font-size: var(--fs-md); font-family: var(--font-body); border: 2px solid var(--color-border); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); outline: none; box-sizing: border-box;">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--color-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="position: absolute; left: 20px; top: 50%; transform: translateY(-50%);"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            </div>
+
+            <div id="search-results" style="display: flex; flex-direction: column; gap: var(--spacing-md);">
+                <p style="color: var(--color-text-muted); text-align: center; padding: 40px;">{{ search_hint }}</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const input = document.getElementById('search-input');
+    const resultsContainer = document.getElementById('search-results');
+    const hintText = {{ search_hint | dump | safe }};
+    const emptyText = {{ search_empty | dump | safe }};
+    let searchIndex = [];
+
+    fetch('/search.json')
+        .then(res => res.json())
+        .then(data => {
+            searchIndex = Array.isArray(data) ? data : [];
+            input.focus();
+        })
+        .catch(() => {
+            resultsContainer.innerHTML = '<p style="color: #991b1b; text-align: center;">Error loading search index.</p>';
+        });
+
+    const escapeHtml = (str) => String(str || '').replace(/[&<>"']/g, s => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+    }[s]));
+
+    input.addEventListener('input', (e) => {
+        const query = e.target.value.toLowerCase().trim();
+        if (query.length < 2) {
+            resultsContainer.innerHTML = `<p style="color: var(--color-text-muted); text-align: center; padding: 40px;">${escapeHtml(hintText)}</p>`;
+            return;
+        }
+
+        const results = searchIndex.filter(page => {
+            if (!page.url || page.url.endsWith('/search/')) return false;
+            return (page.title || '').toLowerCase().includes(query) || (page.content || '').toLowerCase().includes(query);
+        });
+
+        if (results.length === 0) {
+            resultsContainer.innerHTML = `<p style="text-align: center; padding: 40px;">${escapeHtml(emptyText)} "<strong>${escapeHtml(query)}</strong>".</p>`;
+            return;
+        }
+
+        resultsContainer.innerHTML = results.slice(0, 30).map(result => {
+            const content = result.content || '';
+            const idx = content.toLowerCase().indexOf(query);
+            const start = Math.max(0, idx - 60);
+            const snippet = content.slice(start, start + 180).trim();
+            return `
+                <a href="${escapeHtml(result.url)}" style="display: block; padding: 18px 20px; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-md); text-decoration: none; color: inherit; box-shadow: var(--shadow-sm);">
+                    <div style="font-size: 12px; color: var(--color-primary); margin-bottom: 4px;">${escapeHtml(result.url)}</div>
+                    <h3 style="margin: 0 0 6px 0; font-size: var(--fs-md); color: var(--color-text);">${escapeHtml(result.title)}</h3>
+                    ${snippet ? `<p style="margin: 0; font-size: var(--fs-sm); color: var(--color-text-muted);">${escapeHtml(snippet)}...</p>` : ''}
+                </a>
+            `;
+        }).join('');
+    });
+});
+</script>

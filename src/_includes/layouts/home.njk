@@ -4,7 +4,7 @@ layout: layouts/base.njk
 
 <!-- Hero Section -->
 <section class="section radar-sweep-bg"
-    style="position: relative; overflow: hidden; min-height: 90vh; display: flex; align-items: center; padding-top: 80px; padding-bottom: 120px; {% if not heroVideo %}background: url('{{ heroImage | default('/assets/images/Sibakom_Hero_Banner.png') }}') center center/cover no-repeat;{% endif %}">
+    style="position: relative; overflow: hidden; min-height: 90vh; display: flex; align-items: center; padding-top: 80px; padding-bottom: 120px; {% if not heroVideo %}background: url('{{ heroImage | default('/assets/images/Sibakom_Hero_Banner.png', true) | replace(' ', '%20') }}') center center/cover no-repeat;{% endif %}">
 
     {% if heroVideo %}
     <video autoplay loop muted playsinline style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0;">
@@ -103,11 +103,11 @@ document.addEventListener("DOMContentLoaded", () => {
         </div>
         <div class="grid grid-3 gap-md">
             {% set current_lang = page.lang | default("en") %}
-            {% set auto_services = collections.all | getChildren('/' ~ current_lang ~ '/services/') %}
+            {% set auto_services = collections.all | getDirectChildren('/' ~ current_lang ~ '/services/') %}
             {% for item in auto_services %}
             <div class="solution-card">
                 <div class="solution-img-wrapper">
-                    <img src="{{ item.data.image | default(item.data.heroImage) | default('/assets/images/placeholder.jpg') }}" alt="{{ item.data.title }}">
+                    <img src="{{ item.data.image | default(item.data.heroImage, true) | default('/assets/images/placeholder.jpg', true) }}" alt="{{ item.data.title }}">
                 </div>
                 <h3 class="solution-title">{{ item.data.title }}</h3>
                 <p class="solution-desc">{{ item.data.description }}</p>
@@ -207,12 +207,12 @@ document.addEventListener("DOMContentLoaded", () => {
         </div>
         <div class="grid grid-3 gap-md">
             {% set current_lang = page.lang | default("en") %}
-            {% set auto_projects = collections.all | getChildren('/' ~ current_lang ~ '/projects/') %}
+            {% set auto_projects = collections.all | getDirectChildren('/' ~ current_lang ~ '/projects/') %}
             {% for item in auto_projects.slice(0, 3) %}
             <a href="{{ item.url }}" class="project-card" style="text-decoration: none; color: inherit;">
                 <div class="project-img-wrapper">
                     {% if item.data.tag %}<span class="project-tag">{{ item.data.tag }}</span>{% endif %}
-                    <img src="{{ item.data.image | default(item.data.heroImage) | default('/assets/images/placeholder.jpg') }}" alt="{{ item.data.title }}" class="project-img">
+                    <img src="{{ item.data.image | default(item.data.heroImage, true) | default('/assets/images/placeholder.jpg', true) }}" alt="{{ item.data.title }}" class="project-img">
                 </div>
                 <div class="project-content">
                     <h3 class="project-title">{{ item.data.title }}</h3>

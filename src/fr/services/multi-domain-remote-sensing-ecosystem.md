@@ -1,7 +1,7 @@
 ---
 layout: layouts/service.njk
 path: ''
-title: Multi-Domain Remote Sensing Ecosystem
+title: Écosystème de Télédétection Multi-Domaines
 description: ''
 image: /assets/images/Sibakom (33).png
 heroImage: /assets/images/Sibakom (32).png

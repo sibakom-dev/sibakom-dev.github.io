@@ -1,0 +1,357 @@
+---
+layout: layouts/base.njk
+---
+{% set current_lang = page.lang | default("en") %}
+{% set news_items = collections.all | getChildren('/' ~ current_lang ~ '/newsroom/') | sortByDateDesc %}
+
+{% if current_lang == 'id' %}
+    {% set label_all = "Semua Topik" %}
+    {% set label_search = "Cari artikel berita..." %}
+    {% set label_new_post = "+ Tambah Artikel Baru" %}
+    {% set label_read_more = "Baca Artikel" %}
+    {% set label_empty = "Belum ada artikel di Newsroom." %}
+    {% set label_modal_title = "Buat Artikel Newsroom Baru" %}
+    {% set label_publish = "Terbitkan Artikel" %}
+    {% set label_cancel = "Batal" %}
+{% elif current_lang == 'fr' %}
+    {% set label_all = "Tous les sujets" %}
+    {% set label_search = "Rechercher des articles..." %}
+    {% set label_new_post = "+ Nouvel Article" %}
+    {% set label_read_more = "Lire l'article" %}
+    {% set label_empty = "Aucun article trouvé." %}
+    {% set label_modal_title = "Créer un nouvel article" %}
+    {% set label_publish = "Publier l'article" %}
+    {% set label_cancel = "Annuler" %}
+{% else %}
+    {% set label_all = "All Topics" %}
+    {% set label_search = "Search newsroom articles..." %}
+    {% set label_new_post = "+ Add New Post" %}
+    {% set label_read_more = "Read Article" %}
+    {% set label_empty = "No newsroom articles published yet." %}
+    {% set label_modal_title = "Create New Newsroom Post" %}
+    {% set label_publish = "Publish Post" %}
+    {% set label_cancel = "Cancel" %}
+{% endif %}
+
+{% if heroImage %}
+<div class="hero-banner" style="width: 100%; height: 36vh; min-height: 260px; max-height: 440px; overflow: hidden; position: relative; margin-top: 80px;">
+    <img src="{{ heroImage }}" alt="{{ title }}" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+</div>
+{% endif %}
+
+<section class="section" style="{% if not heroImage %}padding-top: 120px;{% else %}padding-top: var(--spacing-xl);{% endif %} min-height: 60vh;">
+    <div class="container">
+        <div class="section-header text-center" style="margin-bottom: var(--spacing-lg);">
+            {% if subtitle %}<span class="section-subtitle">{{ subtitle }}</span>{% endif %}
+            <h1 class="section-title" style="margin-bottom: var(--spacing-sm);">{{ title }}</h1>
+            {% if description %}
+            <p class="section-desc" style="max-width: 680px; margin-inline: auto;">{{ description }}</p>
+            {% endif %}
+        </div>
+
+        {% if content %}
+        <div class="page-content" style="font-size: var(--fs-md); line-height: var(--lh-relaxed); color: var(--color-text); margin-bottom: var(--spacing-lg);">
+            {{ content | safe }}
+        </div>
+        {% endif %}
+
+        <!-- Controls: Search, Filter & Add Post -->
+        <div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin-bottom: var(--spacing-lg); padding: 16px 20px; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-md); box-shadow: var(--shadow-sm);">
+            <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center; flex: 1; min-width: 240px;">
+                <input type="text" id="newsroom-search" placeholder="{{ label_search }}" style="flex: 1; min-width: 200px; max-width: 340px; padding: 10px 14px; border: 1px solid var(--color-border); border-radius: var(--radius-sm); font-family: var(--font-body); font-size: var(--fs-sm); color: var(--color-text); background: var(--color-bg);">
+                <select id="newsroom-topic-filter" style="padding: 10px 14px; border: 1px solid var(--color-border); border-radius: var(--radius-sm); font-family: var(--font-body); font-size: var(--fs-sm); color: var(--color-text); background: var(--color-bg);">
+                    <option value="">{{ label_all }}</option>
+                </select>
+            </div>
+            <button type="button" id="openNewPostBtn" class="btn btn-primary" style="white-space: nowrap;">
+                {{ label_new_post }}
+            </button>
+        </div>
+
+        <!-- Articles Grid -->
+        {% if news_items | length > 0 %}
+        <div id="newsroom-grid" class="grid grid-3 gap-md">
+            {% for item in news_items %}
+            {% set card_img = item.data.image | default(item.data.heroImage, true) | default('/assets/images/placeholder.jpg', true) %}
+            {% set card_topic = item.data.topic | default('', true) %}
+            {% if card_topic | length > 32 %}{% set card_topic = '' %}{% endif %}
+            <a href="{{ item.url }}" class="project-card newsroom-card" data-title="{{ item.data.title | lower }}" data-topic="{{ card_topic | lower }}" data-writer="{{ item.data.writer | default('') | lower }}" style="text-decoration: none; color: inherit; display: flex; flex-direction: column;">
+                <div class="project-img-wrapper">
+                    {% if card_topic %}
+                    <span class="project-tag">{{ card_topic }}</span>
+                    {% elif item.data.tags and item.data.tags.length > 0 %}
+                    <span class="project-tag">{{ item.data.tags[0] }}</span>
+                    {% endif %}
+                    <img src="{{ card_img }}" alt="{{ item.data.title }}" class="project-img" loading="lazy">
+                </div>
+                <div class="project-content" style="display: flex; flex-direction: column; flex: 1;">
+                    <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 12px; color: var(--color-text-muted); margin-bottom: 8px;">
+                        {% if item.data.date %}<span>{{ item.data.date | date_format }}</span>{% endif %}
+                        {% if item.data.writer %}<span>• {{ item.data.writer }}</span>{% endif %}
+                        {% if item.data.read_time %}<span>• {{ item.data.read_time }}</span>{% endif %}
+                    </div>
+                    <h3 class="project-title" style="margin-bottom: 8px;">{{ item.data.title }}</h3>
+                    <p class="project-desc" style="flex: 1;">{{ item.data.description | default(item.templateContent | excerpt(130), true) }}</p>
+                    <span class="project-link" style="margin-top: 12px;">{{ label_read_more }} <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
+                </div>
+            </a>
+            {% endfor %}
+        </div>
+        <p id="newsroom-no-match" style="display: none; text-align: center; padding: 48px 20px; color: var(--color-text-muted);">{{ label_empty }}</p>
+        {% else %}
+        <p style="text-align: center; padding: 48px 20px; color: var(--color-text-muted);">{{ label_empty }}</p>
+        {% endif %}
+    </div>
+</section>
+
+<!-- Add New Post Modal -->
+<div id="newPostModal" style="display: none; position: fixed; inset: 0; z-index: 9999; background: rgba(15, 23, 42, 0.65); backdrop-filter: blur(4px); padding: 20px; overflow-y: auto; align-items: center; justify-content: center;">
+    <div style="background: var(--color-surface); color: var(--color-text); width: 100%; max-width: 720px; border-radius: var(--radius-lg); box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25); border: 1px solid var(--color-border); overflow: hidden; margin: auto;">
+        <div style="display: flex; align-items: center; justify-content: space-between; padding: 20px 24px; border-bottom: 1px solid var(--color-border);">
+            <h2 style="margin: 0; font-size: var(--fs-xl); color: var(--color-text);">{{ label_modal_title }}</h2>
+            <button type="button" id="closeNewPostBtn" aria-label="Close" style="background: transparent; border: none; cursor: pointer; font-size: 24px; line-height: 1; color: var(--color-text-muted); padding: 4px 8px;">&times;</button>
+        </div>
+
+        <form id="newPostForm" style="padding: 24px; display: flex; flex-direction: column; gap: 16px;">
+            <div id="newPostError" style="display: none; padding: 12px 16px; background: #fee2e2; color: #991b1b; border-radius: var(--radius-sm); font-size: var(--fs-sm);"></div>
+            <div id="newPostSuccess" style="display: none; padding: 12px 16px; background: #dcfce7; color: #166534; border-radius: var(--radius-sm); font-size: var(--fs-sm);"></div>
+
+            <div>
+                <label for="postTitle" style="display: block; font-weight: 600; font-size: var(--fs-sm); margin-bottom: 6px;">Title *</label>
+                <input type="text" id="postTitle" name="title" required placeholder="e.g., SIBAKOM Deploys Next-Gen Doppler Radar" style="width: 100%; padding: 10px 12px; border: 1px solid var(--color-border); border-radius: var(--radius-sm); font-family: var(--font-body); font-size: var(--fs-sm); box-sizing: border-box;">
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px;">
+                <div>
+                    <label for="postWriter" style="display: block; font-weight: 600; font-size: var(--fs-sm); margin-bottom: 6px;">Writer</label>
+                    <input type="text" id="postWriter" name="writer" value="SIBAKOM Editorial" style="width: 100%; padding: 10px 12px; border: 1px solid var(--color-border); border-radius: var(--radius-sm); font-family: var(--font-body); font-size: var(--fs-sm); box-sizing: border-box;">
+                </div>
+                <div>
+                    <label for="postReadTime" style="display: block; font-weight: 600; font-size: var(--fs-sm); margin-bottom: 6px;">Read Time</label>
+                    <input type="text" id="postReadTime" name="read_time" value="5 min read" style="width: 100%; padding: 10px 12px; border: 1px solid var(--color-border); border-radius: var(--radius-sm); font-family: var(--font-body); font-size: var(--fs-sm); box-sizing: border-box;">
+                </div>
+                <div>
+                    <label for="postLang" style="display: block; font-weight: 600; font-size: var(--fs-sm); margin-bottom: 6px;">Language</label>
+                    <select id="postLang" name="lang" style="width: 100%; padding: 10px 12px; border: 1px solid var(--color-border); border-radius: var(--radius-sm); font-family: var(--font-body); font-size: var(--fs-sm); background: var(--color-surface); box-sizing: border-box;">
+                        <option value="en" {% if current_lang == 'en' %}selected{% endif %}>English (EN)</option>
+                        <option value="id" {% if current_lang == 'id' %}selected{% endif %}>Indonesia (ID)</option>
+                        <option value="fr" {% if current_lang == 'fr' %}selected{% endif %}>Français (FR)</option>
+                    </select>
+                </div>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px;">
+                <div>
+                    <label for="postTopic" style="display: block; font-weight: 600; font-size: var(--fs-sm); margin-bottom: 6px;">Topic</label>
+                    <input type="text" id="postTopic" name="topic" placeholder="e.g., Weather Radar" style="width: 100%; padding: 10px 12px; border: 1px solid var(--color-border); border-radius: var(--radius-sm); font-family: var(--font-body); font-size: var(--fs-sm); box-sizing: border-box;">
+                </div>
+                <div>
+                    <label for="postTags" style="display: block; font-weight: 600; font-size: var(--fs-sm); margin-bottom: 6px;">Tags (comma-separated)</label>
+                    <input type="text" id="postTags" name="tags" placeholder="e.g., Weather Radar, BMKG, Meteorology" style="width: 100%; padding: 10px 12px; border: 1px solid var(--color-border); border-radius: var(--radius-sm); font-family: var(--font-body); font-size: var(--fs-sm); box-sizing: border-box;">
+                </div>
+            </div>
+
+            <div>
+                <label style="display: block; font-weight: 600; font-size: var(--fs-sm); margin-bottom: 6px;">Cover Image</label>
+                <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center;">
+                    <input type="text" id="postImage" name="image" value="/assets/images/Sibakom_Hero_Banner.png" placeholder="/assets/images/..." style="flex: 1; min-width: 220px; padding: 10px 12px; border: 1px solid var(--color-border); border-radius: var(--radius-sm); font-family: var(--font-body); font-size: var(--fs-sm);">
+                    <select id="postImagePicker" style="max-width: 210px; padding: 10px 12px; border: 1px solid var(--color-border); border-radius: var(--radius-sm); font-family: var(--font-body); font-size: var(--fs-sm); background: var(--color-surface);">
+                        <option value="">Pick existing image...</option>
+                    </select>
+                    <label class="btn btn-secondary" style="cursor: pointer; padding: 9px 14px; font-size: var(--fs-sm);">
+                        Upload Image
+                        <input type="file" id="postImageUpload" accept="image/*" style="display: none;">
+                    </label>
+                </div>
+            </div>
+
+            <div>
+                <label for="postBody" style="display: block; font-weight: 600; font-size: var(--fs-sm); margin-bottom: 6px;">Article Content (Markdown) *</label>
+                <textarea id="postBody" name="body" required rows="7" placeholder="Write your article content here..." style="width: 100%; padding: 12px; border: 1px solid var(--color-border); border-radius: var(--radius-sm); font-family: var(--font-body); font-size: var(--fs-sm); resize: vertical; box-sizing: border-box;"></textarea>
+            </div>
+
+            <label style="display: flex; align-items: center; gap: 8px; font-size: var(--fs-sm); cursor: pointer;">
+                <input type="checkbox" id="postAllLocales" name="publishAllLocales">
+                <span>Also publish to all languages (EN, ID, FR)</span>
+            </label>
+
+            <div style="display: flex; justify-content: flex-end; gap: 10px; padding-top: 8px; border-top: 1px solid var(--color-border);">
+                <button type="button" id="cancelNewPostBtn" class="btn btn-secondary">{{ label_cancel }}</button>
+                <button type="submit" id="submitNewPostBtn" class="btn btn-primary">{{ label_publish }}</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const searchInput = document.getElementById('newsroom-search');
+    const topicSelect = document.getElementById('newsroom-topic-filter');
+    const cards = Array.from(document.querySelectorAll('.newsroom-card'));
+    const noMatch = document.getElementById('newsroom-no-match');
+
+    // Populate unique topics
+    const topics = new Set();
+    cards.forEach(c => {
+        const t = c.getAttribute('data-topic');
+        if (t && t.trim()) topics.add(t.trim());
+    });
+    Array.from(topics).sort().forEach(t => {
+        const opt = document.createElement('option');
+        opt.value = t;
+        opt.textContent = t.replace(/\b\w/g, l => l.toUpperCase());
+        topicSelect.appendChild(opt);
+    });
+
+    const filterCards = () => {
+        const q = (searchInput?.value || '').toLowerCase().trim();
+        const topic = (topicSelect?.value || '').toLowerCase().trim();
+        let visible = 0;
+        cards.forEach(card => {
+            const title = card.getAttribute('data-title') || '';
+            const writer = card.getAttribute('data-writer') || '';
+            const cardTopic = card.getAttribute('data-topic') || '';
+            const matchesQuery = !q || title.includes(q) || writer.includes(q) || cardTopic.includes(q);
+            const matchesTopic = !topic || cardTopic === topic;
+            if (matchesQuery && matchesTopic) {
+                card.style.display = 'flex';
+                visible++;
+            } else {
+                card.style.display = 'none';
+            }
+        });
+        if (noMatch) {
+            noMatch.style.display = visible === 0 ? 'block' : 'none';
+        }
+    };
+
+    if (searchInput) searchInput.addEventListener('input', filterCards);
+    if (topicSelect) topicSelect.addEventListener('change', filterCards);
+
+    // Modal controls
+    const modal = document.getElementById('newPostModal');
+    const openBtn = document.getElementById('openNewPostBtn');
+    const closeBtn = document.getElementById('closeNewPostBtn');
+    const cancelBtn = document.getElementById('cancelNewPostBtn');
+    const form = document.getElementById('newPostForm');
+    const errorBox = document.getElementById('newPostError');
+    const successBox = document.getElementById('newPostSuccess');
+    const submitBtn = document.getElementById('submitNewPostBtn');
+    const imagePicker = document.getElementById('postImagePicker');
+    const imageInput = document.getElementById('postImage');
+    const imageUpload = document.getElementById('postImageUpload');
+
+    let imagesLoaded = false;
+    const loadExistingImages = async () => {
+        if (imagesLoaded || !imagePicker) return;
+        try {
+            const res = await fetch('/api/images');
+            if (!res.ok) return;
+            const data = await res.json();
+            (data.images || []).forEach(imgUrl => {
+                const opt = document.createElement('option');
+                opt.value = imgUrl;
+                opt.textContent = imgUrl.replace('/assets/images/', '');
+                imagePicker.appendChild(opt);
+            });
+            imagesLoaded = true;
+        } catch (err) {
+            console.error('Failed to load image list', err);
+        }
+    };
+
+    const openModal = () => {
+        if (!modal) return;
+        modal.style.display = 'flex';
+        document.body.style.overflow = 'hidden';
+        loadExistingImages();
+    };
+
+    const closeModal = () => {
+        if (!modal) return;
+        modal.style.display = 'none';
+        document.body.style.overflow = '';
+    };
+
+    if (openBtn) openBtn.addEventListener('click', openModal);
+    if (closeBtn) closeBtn.addEventListener('click', closeModal);
+    if (cancelBtn) cancelBtn.addEventListener('click', closeModal);
+    if (modal) {
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) closeModal();
+        });
+    }
+
+    if (imagePicker && imageInput) {
+        imagePicker.addEventListener('change', () => {
+            if (imagePicker.value) imageInput.value = imagePicker.value;
+        });
+    }
+
+    if (imageUpload && imageInput) {
+        imageUpload.addEventListener('change', async () => {
+            const file = imageUpload.files && imageUpload.files[0];
+            if (!file) return;
+            errorBox.style.display = 'none';
+            const reader = new FileReader();
+            reader.onload = async () => {
+                try {
+                    const res = await fetch('/api/upload', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ filename: file.name, dataUrl: reader.result })
+                    });
+                    const data = await res.json();
+                    if (!res.ok) throw new Error(data.error || 'Upload failed');
+                    imageInput.value = data.url;
+                } catch (err) {
+                    errorBox.textContent = err.message;
+                    errorBox.style.display = 'block';
+                }
+            };
+            reader.readAsDataURL(file);
+        });
+    }
+
+    if (form) {
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            errorBox.style.display = 'none';
+            successBox.style.display = 'none';
+            submitBtn.disabled = true;
+            const originalLabel = submitBtn.textContent;
+            submitBtn.textContent = 'Publishing...';
+
+            const payload = {
+                title: document.getElementById('postTitle').value.trim(),
+                writer: document.getElementById('postWriter').value.trim(),
+                read_time: document.getElementById('postReadTime').value.trim(),
+                lang: document.getElementById('postLang').value,
+                topic: document.getElementById('postTopic').value.trim(),
+                tags: document.getElementById('postTags').value.split(',').map(t => t.trim()).filter(Boolean),
+                image: document.getElementById('postImage').value.trim(),
+                body: document.getElementById('postBody').value,
+                publishAllLocales: document.getElementById('postAllLocales').checked
+            };
+
+            try {
+                const res = await fetch('/api/newsroom', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+                const data = await res.json();
+                if (!res.ok) throw new Error(data.error || 'Failed to publish post');
+                successBox.textContent = 'Post published! Opening article...';
+                successBox.style.display = 'block';
+                window.location.href = data.url || window.location.pathname;
+            } catch (err) {
+                errorBox.textContent = err.message;
+                errorBox.style.display = 'block';
+                submitBtn.disabled = false;
+                submitBtn.textContent = originalLabel;
+            }
+        });
+    }
+});
+</script>

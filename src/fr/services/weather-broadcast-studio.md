@@ -1,10 +1,10 @@
 ---
 layout: layouts/service.njk
 path: ''
-title: Weather Broadcast Studio
+title: Studio de Diffusion Météorologique
 description: ''
 image: /assets/images/H12.png
-heroImage: /assets/images/pasted-image-1781167797800.png
+heroImage: /assets/images/H12.png
 ---
 
 #### L'avenir de la communication météorologique commence ici

@@ -1,13 +1,11 @@
 ---
 layout: layouts/service.njk
 path: ''
-title: Custom NWP Models & Analysis
+title: Model & Analisis NWP Kustom
 description: ''
 image: /assets/images/BARON Lynx 1.png
 heroImage: /assets/images/pasted-image-1781166822687.png
 ---
-
-## Versi Bahasa Indonesia
 
 ### Merevolusi Analisis Prediktif Cuaca: Hiper-Lokal, Akurat, dan Real-Time
 

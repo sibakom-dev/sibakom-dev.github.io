@@ -1,34 +1,34 @@
 ---
 layout: layouts/service.njk
 path: ''
-title: Multi-Domain Remote Sensing Ecosystem
+title: Ekosistem Penginderaan Jauh Multi-Domain
 description: ''
 image: /assets/images/Sibakom (33).png
 heroImage: /assets/images/Sibakom (32).png
 ---
 
-En tant que premier intégrateur de systèmes pour les solutions météorologiques, SIBAKOM trace constamment l'avenir de l'intelligence météorologique. Tournés vers l'avenir, nous nous positionnons pour fournir des solutions de télédétection de nouvelle génération hautement sophistiquées, conçues pour scanner, analyser et protéger notre planète depuis l'espace.
+Sebagai integrator sistem terkemuka untuk solusi meteorologi, SIBAKOM terus membentuk masa depan kecerdasan cuaca dan lingkungan. Menatap ke depan, kami memposisikan diri untuk menghadirkan solusi penginderaan jauh generasi terbaru yang sangat canggih, dirancang untuk memindai, menganalisis, dan melindungi planet kita dari luar angkasa.
 
-Cette ligne de services de pointe repose sur une vision stratégique aux côtés de Collecte Localisation Satellites (CLS), la filiale de renommée mondiale de l'Agence spatiale française (CNES). En ancrant nos futures solutions sur les succès mondialement éprouvés de CLS, SIBAKOM se prépare à apporter la télémesure satellitaire de classe mondiale, le traitement avancé des données et la modélisation environnementale prédictive en Indonésie et dans la région plus large de l'ASEAN.
+Lini layanan mutakhir ini dibangun atas visi strategis bersama Collecte Localisation Satellites (CLS), anak perusahaan Badan Antariksa Prancis (CNES) yang diakui secara global. Dengan menyandarkan solusi masa depan kami pada rekam jejak CLS yang telah terbukti di seluruh dunia, SIBAKOM bersiap menghadirkan telemetri satelit kelas dunia, pemrosesan data tingkat lanjut, dan pemodelan lingkungan prediktif ke Indonesia serta kawasan ASEAN yang lebih luas.
 
-En s'appuyant sur l'expérience mondiale inégalée de CLS, SIBAKOM façonne un cadre de haute performance centré sur quatre domaines environnementaux vitaux :
+Memanfaatkan pengalaman global CLS yang tak tertandingi, SIBAKOM merancang kerangka kerja berkinerja tinggi yang berfokus pada empat domain lingkungan yang vital:
 
-##### 1. Intelligence Météorologique Avancée
+##### 1. Kecerdasan Cuaca Tingkat Lanjut
 
-Le suivi atmosphérique constitue le fondement critique de notre vision de la télédétection. En exploitant l'engagement profond de CLS pour une meilleure compréhension des systèmes météorologiques mondiaux, nos futures solutions introduiront des flux de données satellitaires haute fidélité pour les météorologues régionaux. Cette technologie optimisera considérablement la prévision des cyclones tropicaux et le suivi des phénomènes météorologiques violents, permettant aux opérateurs de cartographier les cellules orageuses intenses avec une précision extrême bien avant qu'elles ne touchent terre, offrant ainsi aux communautés le temps vital nécessaire à la gestion des urgences.
+Pemantauan atmosfer merupakan fondasi utama dari visi penginderaan jauh kami. Dengan memanfaatkan komitmen mendalam CLS dalam memahami sistem cuaca global, solusi mendatang kami akan menghadirkan aliran data satelit berketepatan tinggi bagi para ahli meteorologi regional. Teknologi ini akan meningkatkan akurasi prakiraan siklon tropis dan pelacakan cuaca ekstrem secara drastis, memungkinkan operator memetakan sel badai intens dengan presisi tinggi jauh sebelum mencapai daratan sehingga masyarakat memiliki waktu krusial untuk penanganan darurat.
 
-##### 2. Analyse Maritime & Observations Océaniques
+##### 2. Analitik Kelautan & Observasi Samudra
 
-Naviguer et gérer la haute mer exige une maîtrise absolue des données. Notre futur écosystème disposera de modèles satellitaires avancés conçus pour cartographier et analyser les vents océaniques avec une précision inédite. En capturant des informations en temps réel sur les régimes de vent, la hauteur des vagues et la dynamique de la surface de la mer, cette ligne de services vise à aider les autorités maritimes et les flottes commerciales à transformer des eaux tropicales erratiques en corridors de transit prévisibles, hautement optimisés et sécurisés.
+Menavigasi dan mengelola laut lepas menuntut penguasaan data secara menyeluruh. Ekosistem masa depan kami akan menghadirkan model berbasis satelit canggih yang dirancang untuk memetakan dan menganalisis angin laut dengan akurasi tinggi. Dengan menangkap informasi _real-time_ mengenai pola angin, tinggi gelombang, dan dinamika permukaan laut, lini layanan ini bertujuan membantu otoritas maritim serta armada komersial mengubah perairan tropis yang dinamis menjadi koridor pelayaran yang terprediksi, teroptimasi, dan aman.
 
-##### 3. Sécurité Côtière & Maritime
+##### 3. Keselamatan Pesisir & Maritim
 
-Avec des milliers d'îles vulnérables à travers l'ASEAN, la protection côtière est une priorité non négociable. Grâce à l'imagerie spectrale d'élite et aux technologies de radar spatial éprouvées par CLS sur les littoraux du monde entier, ce service à venir permettra de sensibiliser aux risques d'inondation côtière directement depuis l'orbite. Il permettra aux agences gouvernementales et aux industries côtières de cartographier avec précision les anomalies du niveau de la mer, de suivre les modifications du trait de côte et de prendre des décisions infrastructurelles proactives pour sécuriser les ports essentiels et les populations côtières.
+Dengan ribuan pulau yang rentan di seluruh ASEAN, perlindungan pesisir merupakan prioritas utama. Didukung pencitraan spektral unggulan dan teknologi radar antariksa yang telah teruji oleh CLS di berbagai garis pantai dunia, layanan ini menghadirkan kewaspadaan banjir pesisir langsung dari orbit. Hal ini memungkinkan instansi pemerintah dan industri pesisir memetakan anomali permukaan laut secara akurat, memantau perubahan garis pantai, serta mengambil keputusan infrastruktur secara proaktif untuk melindungi pelabuhan penting dan masyarakat pesisir.
 
-##### 4. Agrométéorologie de Précision & Dynamique des Sols
+##### 4. Agrometeorologi Presisi & Dinamika Lahan
 
-Sécuriser les chaînes d'approvisionnement alimentaire régionales exige une observation sophistiquée des terres. Notre vision inclut le déploiement d'avancées satellitaires de pointe dans la détection des eaux de surface et l'imagerie spectrale. Cela permettra aux grands secteurs agricoles d'optimiser les modèles de culture, de surveiller les variations d'humidité des sols sur de vastes territoires et de gérer les bassins fluviaux cruciaux. De plus, ces modèles sont conçus pour percer les secrets des canopées tropicales denses, en fournissant des données vitales pour surveiller la santé de la forêt tropicale et promouvoir un développement régional durable.
+Mengamankan rantai pasok pangan regional membutuhkan observasi daratan yang canggih. Visi kami mencakup penerapan terobosan satelit terbaru dalam deteksi air permukaan dan pencitraan spektral. Hal ini memungkinkan sektor pertanian besar mengoptimalkan pemodelan tanaman, memantau variasi kelembapan tanah di wilayah luas, dan mengelola daerah aliran sungai yang krusial. Selain itu, model ini dirancang untuk menembus kanopi hutan tropis yang lebat guna memantau kesehatan hutan hujan dan mendukung pembangunan berkelanjutan.
 
-#### 
+#### Memberdayakan Keahlian Lokal
 
-Chez SIBAKOM, nous comprenons que l'introduction d'une technologie spatiale de nouvelle génération n'est hautement efficace que lorsqu'elle est associée à une expertise humaine qualifiée. Alors que nous envisageons de déployer ces solutions avancées de télédétection à l'avenir, elles seront parfaitement intégrées à nos programmes d'élite de Renforcement des Capacités (_Capacity Building_). Nous préparons des cadres de formation complets et spécialisés pour garantir que les équipes techniques locales, les prévisionnistes de service et les analystes de données maîtrisent, interprètent et exploitent pleinement ces flux satellitaires avancés dès le premier jour. Nous ne nous contentons pas d'imaginer une technologie sophistiquée ; nous veillons à ce que la région soit entièrement équipée pour la commander de manière irréprochable.
+Di SIBAKOM, kami memahami bahwa penerapan teknologi antariksa generasi terbaru hanya akan efektif sepenuhnya apabila dipadukan dengan keahlian manusia yang terampil. Solusi penginderaan jauh ini akan terintegrasi secara mulus dengan program Peningkatan Kapasitas (_Capacity Building_) unggulan kami guna memastikan tim teknis lokal, prakirawan tugas, dan analis data mampu menguasai, menginterpretasikan, serta memanfaatkan aliran data satelit canggih tersebut sejak hari pertama.

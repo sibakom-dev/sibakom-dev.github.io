@@ -1,7 +1,7 @@
 ---
 layout: layouts/service.njk
 path: ''
-title: 3D LiDAR Monitoring & Atmospheric Analytics
+title: Pemantauan LiDAR 3D & Analitik Atmosfer
 description: ''
 image: /assets/images/H7.jpg
 heroImage: /assets/images/H9c.png
@@ -11,7 +11,7 @@ heroImage: /assets/images/H9c.png
 
 _Light Detection and Ranging_ (LiDAR) mewakili lini depan dalam teknologi pemprofilan atmosfer. Bermitra dengan teknologi kelas dunia dari Raymetrics, SIBAKOM menyediakan solusi pemindaian 3D canggih untuk melacak bahaya atmosfer yang tidak terlihat secara _real-time_.
 
-![](../../../f90f5658cd65/services/Raymetrics.png)
+![Raymetrics 3D LiDAR](/assets/images/Raymetrics.png)
 
 #### Mendefinisikan Ulang Kecerdasan Atmosfer
 

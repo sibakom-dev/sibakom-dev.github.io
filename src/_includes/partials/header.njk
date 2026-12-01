@@ -13,21 +13,68 @@
         <nav class="nav-menu">
             <ul class="nav-links">
                 <li class="nav-item {% if page.url == '/id/' or page.url == '/en/' or page.url == '/fr/' %}active{% endif %}"><a href="{{ '/' | locale_url }}">Home</a></li>
+                {% set current_lang = page.lang | default("en") %}
                 <li class="nav-item dropdown {% if '/about/' in page.url %}active{% endif %}">
                     <a href="{{ '/about/' | locale_url }}" style="display: flex; align-items: center; gap: 4px;">About Us <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></a>
+                    {% set spec_children = collections.all | getDirectChildren('/' ~ current_lang ~ '/about/specializations/') | sortByTitle %}
                     <ul class="dropdown-menu">
-                        <li class="dropdown-item"><a href="{{ '/about/specialization/' | locale_url }}">Specialization</a></li>
-                        <li class="dropdown-item"><a href="{{ '/about/strategic-partners/' | locale_url }}">Strategic Partner</a></li>
+                        <li class="dropdown-item {% if spec_children | length > 0 %}has-submenu{% endif %}">
+                            <a href="{{ '/about/specialization/' | locale_url }}">
+                                <span>Specialization</span>
+                                {% if spec_children | length > 0 %}
+                                <svg class="submenu-arrow" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                                {% endif %}
+                            </a>
+                            {% if spec_children | length > 0 %}
+                            <ul class="dropdown-submenu">
+                                <li class="dropdown-item"><a href="{{ '/about/specializations/' | locale_url }}"><span>Overview</span></a></li>
+                                {% for sub in spec_children %}
+                                <li class="dropdown-item"><a href="{{ sub.url }}"><span>{{ sub.data.title }}</span></a></li>
+                                {% endfor %}
+                            </ul>
+                            {% endif %}
+                        </li>
+                        <li class="dropdown-item"><a href="{{ '/about/strategic-partners/' | locale_url }}"><span>Strategic Partner</span></a></li>
                     </ul>
                 </li>
                 <li class="nav-item dropdown {% if '/services/' in page.url %}active{% endif %}">
                     <a href="{{ '/services/' | locale_url }}" style="display: flex; align-items: center; gap: 4px;">Services & Products <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></a>
+                    {% set header_services = collections.all | getDirectChildren('/' ~ current_lang ~ '/services/') | sortByTitle %}
+                    {% set has_parent_groups = false %}
+                    {% set has_leaf_services = false %}
+                    {% for item in header_services %}
+                        {% set item_children = collections.all | getDirectChildren(item.url) %}
+                        {% if item_children | length > 0 %}
+                            {% set has_parent_groups = true %}
+                        {% else %}
+                            {% set has_leaf_services = true %}
+                        {% endif %}
+                    {% endfor %}
                     <ul class="dropdown-menu">
-                        {% set current_lang = page.lang | default("en") %}
-                        {% set header_services = collections.all | getChildren('/' ~ current_lang ~ '/services/') %}
-                        
                         {% for item in header_services %}
-                        <li class="dropdown-item"><a href="{{ item.url }}">{{ item.data.title }}</a></li>
+                        {% set sub_items = collections.all | getDirectChildren(item.url) | sortByTitle %}
+                        {% if sub_items | length > 0 %}
+                        <li class="dropdown-item has-submenu">
+                            <a href="{{ item.url }}">
+                                <span>{{ item.data.title }}</span>
+                                <svg class="submenu-arrow" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                            </a>
+                            <ul class="dropdown-submenu">
+                                {% for sub in sub_items %}
+                                <li class="dropdown-item"><a href="{{ sub.url }}"><span>{{ sub.data.title }}</span></a></li>
+                                {% endfor %}
+                            </ul>
+                        </li>
+                        {% endif %}
+                        {% endfor %}
+                        {% if has_parent_groups and has_leaf_services %}
+                        <li class="dropdown-divider" role="separator"></li>
+                        {% endif %}
+                        {% for item in header_services %}
+                        {% set sub_items = collections.all | getDirectChildren(item.url) %}
+                        {% if sub_items | length == 0 %}
+                        <li class="dropdown-item"><a href="{{ item.url }}"><span>{{ item.data.title }}</span></a></li>
+                        {% endif %}
                         {% endfor %}
                     </ul>
                 </li>
@@ -43,7 +90,7 @@
                     </a>
                 </li>
                 <li class="nav-item dropdown lang-item">
-                    <a href="#" style="display: flex; align-items: center; gap: 4px;">🌐 {% if 'en' in page.url %}EN{% elif 'fr' in page.url %}FR{% else %}ID{% endif %} <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></a>
+                    <a href="#" style="display: flex; align-items: center; gap: 4px;">🌐 {% if page.lang == 'en' %}EN{% elif page.lang == 'fr' %}FR{% else %}ID{% endif %} <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></a>
                     <ul class="dropdown-menu lang-dropdown" style="min-width: 120px;">
                         <li class="dropdown-item"><a href="/id{{ page.url | replace('/en/', '/') | replace('/fr/', '/') | replace('/id/', '/') }}" style="display: flex; align-items: center; gap: 8px;"><img src="https://flagcdn.com/id.svg" width="16" alt="Indonesia"> Indonesia</a></li>
                         <li class="dropdown-item"><a href="/en{{ page.url | replace('/en/', '/') | replace('/fr/', '/') | replace('/id/', '/') }}" style="display: flex; align-items: center; gap: 8px;"><img src="https://flagcdn.com/gb.svg" width="16" alt="English"> English</a></li>

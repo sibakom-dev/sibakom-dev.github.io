@@ -18,14 +18,14 @@ layout: layouts/base.njk
         </div>
 
         {% set current_lang = page.lang | default("en") %}
-        {% set child_pages = collections.all | getChildren(page.url) %}
+        {% set child_pages = collections.all | getDirectChildren(page.url) %}
         {% if child_pages | length > 0 %}
         <div class="grid grid-3 gap-md" style="margin-top: var(--spacing-xl);">
             {% for item in child_pages %}
             <a href="{{ item.url }}" class="project-card" style="text-decoration: none; color: inherit;">
                 <div class="project-img-wrapper">
                     {% if item.data.tag %}<span class="project-tag">{{ item.data.tag }}</span>{% endif %}
-                    <img src="{{ item.data.image | default(item.data.heroImage) | default('/assets/images/placeholder.jpg') }}" alt="{{ item.data.title }}" class="project-img">
+                    <img src="{{ item.data.image | default(item.data.heroImage, true) | default('/assets/images/placeholder.jpg', true) }}" alt="{{ item.data.title }}" class="project-img">
                 </div>
                 <div class="project-content">
                     <h3 class="project-title">{{ item.data.title }}</h3>

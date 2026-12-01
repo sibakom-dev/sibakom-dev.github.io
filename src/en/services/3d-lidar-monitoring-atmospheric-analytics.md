@@ -7,52 +7,52 @@ image: /assets/images/H7.jpg
 heroImage: /assets/images/H9c.png
 ---
 
-### Pemetaan Real-Time Atmosfer yang Tak Terlihat
+### Real-Time Mapping of the Invisible Atmosphere
 
-_Light Detection and Ranging_ (LiDAR) mewakili lini depan dalam teknologi pemprofilan atmosfer. Bermitra dengan teknologi kelas dunia dari Raymetrics, SIBAKOM menyediakan solusi pemindaian 3D canggih untuk melacak bahaya atmosfer yang tidak terlihat secara _real-time_.
+Light Detection and Ranging (LiDAR) represents the forefront of atmospheric profiling technology. Partnering with world-class technology from Raymetrics, SIBAKOM delivers advanced 3D scanning solutions to track invisible atmospheric hazards in real time.
 
-![](../../../f90f5658cd65/services/Raymetrics.png)
+![Raymetrics 3D LiDAR](/assets/images/Raymetrics.png)
 
-#### Mendefinisikan Ulang Kecerdasan Atmosfer
+#### Redefining Atmospheric Intelligence
 
-Sensor titik (_point sensor_) tradisional hanya mengukur polusi di tingkat permukaan, menyisakan area buta (_blind spot_) yang sangat besar terkait kondisi udara di atas kita. Sistem 3D Scanning LiDAR dari SIBAKOM sepenuhnya mengubah aturan main dengan memetakan seluruh distribusi vertikal dan horizontal dari materi partikulat dan aerosol secara aktif di atas area perkotaan dan kompleks industri.
+Traditional point sensors only measure pollution at ground level, leaving massive blind spots regarding air conditions above us. SIBAKOM’s 3D Scanning LiDAR system completely changes the game by actively mapping the full vertical and horizontal distribution of particulate matter and aerosols across urban areas and industrial complexes.
 
-Dibangun di atas platform unggulan PMeye milik Raymetrics, teknologi mutakhir ini menggunakan arsitektur pemrosesan yang unik untuk mengubah sinyal laser mentah menjadi data konsentrasi materi partikulat absolut yang presisi. Dirancang untuk pengoperasian yang sepenuhnya otomatis tanpa pengawasan, sistem ini menjadi alat yang sangat penting untuk kepatuhan industri berat, keselamatan penerbangan, dan manajemen kesehatan masyarakat di seluruh negeri.
+Built on Raymetrics’ flagship PMeye platform, this cutting-edge technology uses a unique processing architecture to convert raw laser signals into precise, absolute particulate matter concentration data. Engineered for fully automated, unattended operation, the system is a critical tool for heavy-industry compliance, aviation safety, and public health management nationwide.
 
-#### Kapabilitas Utama yang Kuat
+#### Powerful Core Capabilities
 
-##### 1. Pemindaian & Pemprofilan 360° Canggih
+##### 1. Advanced 360° Scanning & Profiling
 
-- **Cakupan Sferis Penuh:** Sistem melakukan pemindaian horizontal terus-menerus hingga 360° dan pemindaian zenit vertikal mulai dari -6° hingga 90°.
-- **Presisi Spasial Tinggi:** Menangkap data lingkungan melintasi jarak jauh dengan resolusi spasial yang tajam sebesar 3,75 meter.
-- **Pemantauan Emisi Sektoral:** Dapat dikonfigurasi untuk melakukan pemindaian sektor yang sangat terlokalisasi untuk mengisolasi, melacak, dan mengukur emisi dari proses pabrik tertentu.
+- **Full Spherical Coverage:** The system performs continuous 360° horizontal scanning and vertical zenith scanning from -6° to 90°.
+- **High Spatial Precision:** Captures environmental data across long distances with a sharp spatial resolution of 3.75 meters.
+- **Sectoral Emission Monitoring:** Configurable for highly localized sector scans to isolate, track, and measure emissions from specific plant processes.
 
-##### 2. Perangkat Keras Optik & Keamanan Terbaik
+##### 2. Best-in-Class Optical Hardware & Safety
 
-- **Teknologi Laser yang Aman bagi Mata:** Platform ini menggunakan laser depolarisasi pemindaian UV yang aman bagi mata, memancarkan cahaya pada panjang gelombang 355 nm.
-- **Laju Pulsa Volumetrik:** Beroperasi dengan energi sebesar 30 mJ per pulsa dan frekuensi repetisi 20 Hz, menghasilkan aliran data berkelanjutan yang padat.
-- **Deteksi Saluran Ganda:** Dilengkapi dengan teleskop 200 mm, sistem ini mengukur panjang gelombang deteksi 355p dan 355s untuk mengevaluasi sifat optik aerosol yang kompleks.
+- **Eye-Safe Laser Technology:** The platform utilizes an eye-safe UV depolarization scanning laser emitting light at a 355 nm wavelength.
+- **Volumetric Pulse Rate:** Operates at 30 mJ per pulse with a 20 Hz repetition frequency, generating a dense, continuous data stream.
+- **Dual-Channel Detection:** Equipped with a 200 mm telescope, the system measures 355p and 355s detection wavelengths to evaluate complex aerosol optical properties.
 
-##### 3. Kecerdasan Otomatis & Jaminan Kualitas
+##### 3. Automated Intelligence & Quality Assurance
 
-- **Kepatuhan Standar Global:** Sistem kami secara ketat mematuhi prosedur Jaminan Kualitas (_Quality Assurance_) internasional EARLINET/ACTRIS.
-- **Pengoperasian Terus-menerus 24/7:** Seluruh infrastruktur dirancang tangguh (_ruggedized_) untuk pengoperasian lapangan yang mandiri dan tanpa pengawasan selama 24/7.
-- **Pemrosesan Data Otomatis:** Rangkaian prosesor internal yang cerdas secara otomatis mengubah data mentah menjadi plot permukaan dan grafik tingkat tinggi tanpa memerlukan input manual dari pengguna, serta menyimpan semua file dalam format standar NetCDF4.
+- **Global Standards Compliance:** Our systems strictly adhere to international EARLINET/ACTRIS Quality Assurance procedures.
+- **Continuous 24/7 Operation:** The entire infrastructure is ruggedized for autonomous, unattended 24/7 field operation.
+- **Automated Data Processing:** An intelligent internal processor suite automatically transforms raw data into high-level surface plots and charts without requiring manual user input, storing all files in the standard NetCDF4 format.
 
-#### Aplikasi Premium: Melindungi Industri & Masyarakat
+#### Flagship Applications: Protecting Industry & Communities
 
-##### Pelacakan Abu Vulkanik & Keselamatan Penerbangan
+##### Volcanic Ash Tracking & Aviation Safety
 
-Indonesia berada langsung di jalur Cincin Api (_Ring of Fire_) yang volatil, di mana keselamatan penerbangan sangat bergantung pada pelacakan abu vulkanik yang cepat dan presisi. Jaringan LiDAR depolarisasi canggih kami dapat membedakan secara mulus antara awan air yang tidak berbahaya dan partikel abu silikat yang abrasif. Sistem ini secara instan mengukur ketinggian gumpalan asap (_plume altitude_) dan kedalaman optik sekaligus menghitung konsentrasi massa, memungkinkan otoritas menetapkan zona larangan terbang dengan percaya diri demi melindungi jutaan penumpang.
+Indonesia lies directly along the volatile Ring of Fire, where aviation safety depends heavily on rapid and precise volcanic ash tracking. Our advanced depolarization LiDAR network seamlessly distinguishes between harmless water clouds and abrasive silicate ash particles. The system instantaneously measures plume altitude and optical depth while calculating mass concentration, allowing authorities to define no-fly zones with confidence to protect millions of passengers.
 
-##### Pemprofilan Kualitas Udara Perkotaan & Kesadaran Publik
+##### Urban Air Quality Profiling & Public Awareness
 
-Kami memberdayakan pemerintah daerah untuk melindungi kesehatan masyarakat dengan melacak materi partikulat PM2.5 dan PM10 secara aktif dalam format 3D penuh. Dengan memantau ketinggian Lapisan Batas Planet (_Planetary Boundary Layer_ / PBL) secara akurat dan mengidentifikasi lapisan inversi atmosfer, teknologi LiDAR kami mampu memetakan distribusi polusi secara tepat serta mengidentifikasi sumber emisi spesifik. Ini menyediakan sistem peringatan dini yang sangat berharga untuk peristiwa kabut asap lintas batas (_transboundary haze_), menjaga masyarakat agar tetap mendapatkan informasi dan tetap aman.
+We empower local governments to protect public health by actively tracking PM2.5 and PM10 particulate matter in full 3D. By accurately monitoring Planetary Boundary Layer (PBL) height and identifying atmospheric inversion layers, our LiDAR technology maps pollution distribution precisely and pinpoints specific emission sources. This provides an invaluable early warning system for transboundary haze events, keeping communities informed and safe.
 
-##### Penginderaan Jauh Emisi Industri
+##### Industrial Emissions Remote Sensing
 
-Untuk operasi industri berat, seperti pabrik baja, kilang minyak, dan fasilitas manufaktur, platform kami berfungsi sebagai aset utama dalam kepatuhan lingkungan. Telah divalidasi secara ekstensif bersama dengan alat penghitung PM _in-situ_, Scanning LiDAR ini memberikan estimasi konsentrasi PM yang sangat akurat di berbagai lokasi pabrik dari jarak hingga satu kilometer. Teknologi ini menyediakan data dengan korelasi tinggi yang jelas bagi operator korporat untuk memverifikasi keselamatan lingkungan dan mengelola emisi pabrik secara dinamis.
+For heavy-industry operations such as steel mills, oil refineries, and manufacturing facilities, our platform serves as a premier asset for environmental compliance. Extensively validated alongside in-situ PM counters, this Scanning LiDAR provides highly accurate PM concentration estimates across facility sites from distances up to one kilometer. It gives corporate operators clear, high-correlation data to verify environmental safety and dynamically manage plant emissions.
 
-Sebagai Integrator Sistem Tepercaya untuk Solusi Lingkungan, SIBAKOM menghadirkan teknologi meteorologi, maritim, dan infrastruktur presisi di seluruh Indonesia. Dengan menjembatani inovasi LiDAR kelas dunia dari Raymetrics dengan keahlian integrasi sistem lokal kami, kami menawarkan lapisan perlindungan atmosfer elite yang hiper-akurat untuk industri dan masyarakat luas.
+As a Trusted System Integrator for Environmental Solutions, SIBAKOM delivers precision meteorological, maritime, and infrastructure technologies across Indonesia. By bridging Raymetrics’ world-class LiDAR innovation with our local system integration expertise, we deliver an elite, hyper-accurate layer of atmospheric protection for industry and the broader public.
 
-**Pantau yang Tak Terlihat. Lindungi Operasi Anda. Amankan Masa Depan bersama SIBAKOM.** Hubungi kantor pusat korporat kami di Jakarta hari ini untuk menjelajahi solusi pemantauan 3D LiDAR otomatis kami.
+**Monitor the Invisible. Protect Your Operations. Secure the Future with SIBAKOM.** Contact our Jakarta corporate headquarters today to explore our automated 3D LiDAR monitoring solutions.

@@ -46,7 +46,7 @@ highlighted_projects:
   - link: /projects/meteorology-broadcasting-studio/
     description: A modern, fully-equipped studio for broadcasting real-time weather reports.
     title: Meteorology Broadcasting Studio
-    image: /assets/images/pasted-image-1781167797800.png
+    image: /assets/images/H12.png
     tag: Broadcasting
 projects_btn_link: /projects/
 projects_btn_text: Explore Project Profile
@@ -102,7 +102,7 @@ solutions_cards:
     description: Advanced aerosol tracking and volcanic ash detection.
     link_text: Explore LiDAR
     link: /services/lidar-monitoring/
-  - image: /assets/images/pasted-image-1781167797800.png
+  - image: /assets/images/H12.png
     title: Broadcast Studio
     description: Professional weather broadcast virtual studios and rendering equipment.
     link_text: Explore Studio

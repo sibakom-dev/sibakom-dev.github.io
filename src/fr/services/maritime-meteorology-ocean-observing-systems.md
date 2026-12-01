@@ -1,13 +1,13 @@
 ---
 layout: layouts/service.njk
 path: ''
-title: Maritime Meteorology & Ocean Observation Systems
+title: Météorologie Maritime & Systèmes d'Observation Océanique
 description: ''
 image: /assets/images/H13.jpg
 heroImage: /assets/images/Sibakom (1).png
 ---
 
-### Exploiter l'Intelligence MetOcean untuk Protéger la Frontière Archipélagique
+### Exploiter l'Intelligence MetOcean pour Protéger la Frontière Archipélagique
 
 Les vastes territoires maritimes exigent une intelligence océanographique inégalée. Inspiré par les pionniers de l'industrie mondiale tels que CLS, SIBAKOM conçoit et déploie une infrastructure de météorologie maritime de nouvelle génération pour sécuriser les routes maritimes, défendre les actifs énergétiques en mer (_offshore_) et protéger les communautés côtières de toute la région.
 
@@ -25,7 +25,7 @@ Grâce à nos partenariats stratégiques de longue date avec des leaders mondiau
 
 ##### 1. Réseaux de Bouées Ancrées à Haute Performance
 
-Nous fournissons et ancrons stratégiquement des stations de bouées ancrées otonomes et robustes dans les zones critiques de haute mer et de littoral.
+Nous fournissons et ancrons stratégiquement des stations de bouées ancrées autonomes et robustes dans les zones critiques de haute mer et de littoral.
 
 - **Télémétrie Autonome :** Chaque station flottante fonctionne de manière autonome et s'appuie sur une télémétrie par satellite Iridium sécurisée pour transmettre en continu des flux de données en direct aux centres de commandement à terre.
 - **Capteurs Embarqués Complets :** Les bouées mesurent en temps réel la température de surface de la mer (SST) et la salinité afin d'identifier les changements océaniques et le potentiel thermique.
