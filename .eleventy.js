@@ -59,6 +59,7 @@ module.exports = function (eleventyConfig) {
   });
 
   eleventyConfig.ignores.add("src/**/.sveltia-tmp-*");
+  eleventyConfig.ignores.add("src/search.json.11ty.js");
 
   eleventyConfig.addPassthroughCopy("src/assets");
   
