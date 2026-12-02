@@ -1,8 +1,11 @@
 ---
-title: Strategic Partner
-heroImage: /assets/images/Desain tanpa judul (2).png
-description: Learn more about our strategic partner.
 layout: layouts/about.njk
+title: Strategic Partner
+description: Learn more about our strategic partner.
+image: /assets/images/Our Partners.jpg
+heroImage: /assets/images/Our Partners.jpg
+sections: []
+grid_cards: []
 ---
 
 Di SIBAKOM, kami percaya bahwa menghadirkan kecerdasan lingkungan kelas dunia membutuhkan teknologi kelas dunia. Kami tidak hanya menyediakan produk mandiri (_standalone_); kami membangun kemitraan strategis yang mendalam dan elite dengan produsen global terkemuka, badan antariksa, dan otoritas pemerintah untuk memastikan ekosistem terintegrasi kami adalah yang paling maju, canggih, dan andal di pasar.

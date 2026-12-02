@@ -1,8 +1,11 @@
 ---
-title: Strategic Partner
-heroImage: /assets/images/Desain tanpa judul (2).png
-description: Learn more about our strategic partner.
 layout: layouts/about.njk
+title: Strategic Partner
+description: Learn more about our strategic partner.
+image: /assets/images/Our Partners.jpg
+heroImage: /assets/images/Our Partners.jpg
+sections: []
+grid_cards: []
 ---
 
 We believe that successful technology solutions are built through strong collaboration and trusted partnerships. By working closely with leading global technology providers, we are able to deliver integrated systems that combine proven technologies with local expertise and project experience.

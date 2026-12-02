@@ -1,8 +1,11 @@
 ---
-title: Strategic Partner
-heroImage: /assets/images/Desain tanpa judul (2).png
-description: Learn more about our strategic partner.
 layout: layouts/about.njk
+title: Strategic Partner
+description: Learn more about our strategic partner.
+image: /assets/images/Our Partners.jpg
+heroImage: /assets/images/Our Partners.jpg
+sections: []
+grid_cards: []
 ---
 
 Chez SIBAKOM, nous sommes convaincus que la fourniture d'une intelligence environnementale de classe mondiale exige une technologie de classe mondiale. Nous ne fournissons pas de simples produits autonomes ; nous forgeons des partenariats stratégiques profonds et d'élite avec des fabricants mondiaux de premier plan, des agences spatiales et des autorités gouvernementales afin de garantir que nos écosystèmes intégrés soient les plus avancés, sophistiqués et fiables du marché.
