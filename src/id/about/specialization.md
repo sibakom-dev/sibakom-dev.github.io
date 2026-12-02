@@ -1,8 +1,11 @@
 ---
-title: Specialization
-heroImage: /assets/images/Desain tanpa judul (3).png
-description: Learn more about our specialization.
 layout: layouts/about.njk
+title: Specialization
+description: Learn more about our specialization.
+image: /assets/images/2.png
+heroImage: /assets/images/Desain tanpa judul (3).png
+sections: []
+grid_cards: []
 ---
 
 Sebagai Integrator Sistem terkemuka untuk Solusi Lingkungan, SIBAKOM tidak hanya menyediakan peralatan. Kami merancang ekosistem observasi ujung-ke-ujung (_end-to-end_). Tim teknik spesialis kami memiliki pengetahuan domain yang mendalam di berbagai disiplin ilmu meteorologi, maritim, dan infrastruktur, memastikan bahwa setiap sensor, server, dan simpul transmisi beroperasi tanpa hambatan.

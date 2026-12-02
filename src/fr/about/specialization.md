@@ -1,8 +1,11 @@
 ---
-title: Specialization
-heroImage: /assets/images/Desain tanpa judul (3).png
-description: Learn more about our specialization.
 layout: layouts/about.njk
+title: Specialization
+description: Learn more about our specialization.
+image: /assets/images/2.png
+heroImage: /assets/images/Desain tanpa judul (3).png
+sections: []
+grid_cards: []
 ---
 
 En tant qu'intégrateur de systèmes de premier plan pour les solutions environnementales, SIBAKOM ne se contente pas de fournir des équipements. Nous concevons des écosystèmes d'observation de bout en bout. Nos équipes d'ingénieurs spécialisés possèdent une connaissance approfondie du domaine à travers de multiples disciplines météorologiques, maritimes et infrastructurelles, garantissant que chaque capteur, serveur et nœud de transmission fonctionne parfaitement.

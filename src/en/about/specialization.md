@@ -1,8 +1,11 @@
 ---
-title: Specialization
-heroImage: /assets/images/Desain tanpa judul (3).png
-description: Learn more about our specialization.
 layout: layouts/about.njk
+title: Specialization
+description: Learn more about our specialization.
+image: /assets/images/2.png
+heroImage: /assets/images/Desain tanpa judul (3).png
+sections: []
+grid_cards: []
 ---
 
 As a premier System Integrator for Meteorological Solutions, SIBAKOM does not just supply equipment. We engineer end-to-end observational ecosystems. Our specialized engineering teams possess deep domain knowledge across multiple meteorological, maritime, and infrastructural disciplines, ensuring that every sensor, server, and transmission node operates flawlessly.
