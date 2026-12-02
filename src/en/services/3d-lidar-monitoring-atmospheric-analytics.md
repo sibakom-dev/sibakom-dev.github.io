@@ -1,10 +1,12 @@
 ---
 layout: layouts/service.njk
-path: ''
 title: 3D LiDAR Monitoring & Atmospheric Analytics
+image: /assets/images/Lidar R close up.jpeg
+heroImage: /assets/images/Lidar R.18 AM.jpeg
 description: ''
-image: /assets/images/H7.jpg
-heroImage: /assets/images/H9c.png
+sections: []
+grid_cards: []
+path: ''
 ---
 
 ### Real-Time Mapping of the Invisible Atmosphere

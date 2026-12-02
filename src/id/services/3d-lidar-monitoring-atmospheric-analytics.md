@@ -1,10 +1,12 @@
 ---
 layout: layouts/service.njk
-path: ''
 title: Pemantauan LiDAR 3D & Analitik Atmosfer
+image: /assets/images/Lidar R close up.jpeg
+heroImage: /assets/images/Lidar R.18 AM.jpeg
 description: ''
-image: /assets/images/H7.jpg
-heroImage: /assets/images/H9c.png
+sections: []
+grid_cards: []
+path: ''
 ---
 
 ### Pemetaan Real-Time Atmosfer yang Tak Terlihat
