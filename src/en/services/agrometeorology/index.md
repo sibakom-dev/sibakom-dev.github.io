@@ -1,9 +1,11 @@
 ---
 layout: layouts/page.njk
 title: Agrometeorology
+image: /assets/images/Sibakom (26).png
+heroImage: /assets/images/pasted-image-1781167377773.png
 description: Precision agricultural weather stations, soil moisture analytics, crop modeling, and drought/flood early warning for resilient farming.
-heroImage: /assets/images/pages/precision-agriculture.jpg
-image: /assets/images/pages/precision-agriculture.jpg
+sections: []
+grid_cards: []
 ---
 
 Transforming agricultural productivity through precision weather data, micro-climate analytics, and automated monitoring systems tailored for the Indonesian landscape.

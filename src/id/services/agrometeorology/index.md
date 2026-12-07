@@ -1,9 +1,11 @@
 ---
 layout: layouts/page.njk
 title: Agrometeorologi
+image: /assets/images/Sibakom (26).png
+heroImage: /assets/images/pasted-image-1781167377773.png
 description: Stasiun cuaca pertanian presisi, analitik kelembapan tanah, pemodelan tanaman, dan peringatan dini kekeringan serta banjir.
-heroImage: /assets/images/pages/precision-agriculture.jpg
-image: /assets/images/pages/precision-agriculture.jpg
+sections: []
+grid_cards: []
 ---
 
 Mentransformasi produktivitas pertanian melalui data cuaca presisi, analitik iklim mikro, dan sistem pemantauan otomatis yang disesuaikan untuk lanskap kepulauan Indonesia.

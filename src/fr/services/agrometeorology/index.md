@@ -1,9 +1,11 @@
 ---
 layout: layouts/page.njk
 title: Agrométéorologie
+image: /assets/images/Sibakom (26).png
+heroImage: /assets/images/pasted-image-1781167377773.png
 description: Stations météorologiques agricoles de précision, analyse de l'humidité des sols, modélisation des cultures et alertes sécheresse/inondation.
-heroImage: /assets/images/pages/precision-agriculture.jpg
-image: /assets/images/pages/precision-agriculture.jpg
+sections: []
+grid_cards: []
 ---
 
 Transformer la productivité agricole grâce aux données météorologiques de précision, à l'analyse microclimatique et aux systèmes de surveillance automatisés adaptés à l'archipel indonésien.
