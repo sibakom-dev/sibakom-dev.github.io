@@ -1,7 +1,7 @@
 /* Master Stylesheet for SIBAKOM Website */
 
-@import url('variables.css');
-@import url('base.css');
-@import url('layout.css');
-@import url('components.css');
-@import url('about.css');
+@import url('variables.css?v=1.5');
+@import url('base.css?v=1.5');
+@import url('layout.css?v=1.5');
+@import url('components.css?v=1.5');
+@import url('about.css?v=1.5');

@@ -14,7 +14,7 @@
 
             <!-- Column 1: Logo & Description -->
             <div>
-                <a href="{{ '/' | locale_url }}" class="footer-logo" style="display: flex; justify-content: flex-start; align-items: center; margin-bottom: var(--spacing-sm);">
+                <a href="{{ '/' | safe_locale_url }}" class="footer-logo" style="display: flex; justify-content: flex-start; align-items: center; margin-bottom: var(--spacing-sm);">
                     <img src="/assets/images/Sibakom_Logo.png" alt="SIBAKOM Logo"
                         style="height: 60px; object-fit: contain; filter: brightness(0) invert(1);">
                 </a>
@@ -32,10 +32,10 @@
             <div>
                 <h4 class="footer-title">{{ t.quick_links_title }}</h4>
                 <ul class="footer-links" style="gap: var(--spacing-sm);">
-                    <li><a href="{{ '/' | locale_url }}">{{ t.nav_home }}</a></li>
-                    <li><a href="{{ '/about/' | locale_url }}">{{ t.nav_about }}</a></li>
-                    <li><a href="{{ '/projects/' | locale_url }}">{{ t.nav_projects }}</a></li>
-                    <li><a href="{{ '/contact/' | locale_url }}">{{ t.nav_contact }}</a></li>
+                    <li><a href="{{ '/' | safe_locale_url }}">{{ t.nav_home }}</a></li>
+                    <li><a href="{{ '/about/' | safe_locale_url }}">{{ t.nav_about }}</a></li>
+                    <li><a href="{{ '/projects/' | safe_locale_url }}">{{ t.nav_projects }}</a></li>
+                    <li><a href="{{ '/contact/' | safe_locale_url }}">{{ t.nav_contact }}</a></li>
                 </ul>
             </div>
 
@@ -43,8 +43,8 @@
             <div>
                 <h4 class="footer-title">{{ t.services_title }}</h4>
                 <ul class="footer-links" style="gap: var(--spacing-sm);">
-                    {% set servicesUrl = '/services/' | locale_url %}
-                    {% set servicePages = collections.all | getChildren(servicesUrl) %}
+                    {% set servicesUrl = '/services/' | safe_locale_url(lang) %}
+                    {% set servicePages = collections.all | getDirectChildren(servicesUrl) | sortByTitle %}
                     {% for sPage in servicePages %}
                     <li><a href="{{ sPage.url }}">{{ sPage.data.title }}</a></li>
                     {% endfor %}
@@ -118,8 +118,8 @@
         <div class="footer-bottom">
             <div class="footer-copy">&copy; 2026 SIBAKOM. {{ t.rights_reserved }}</div>
             <div class="footer-bottom-links">
-                <a href="{{ '/legal/privacy-policy/' | locale_url | default('/legal/privacy-policy/') }}">{{ t.privacy_policy }}</a>
-                <a href="{{ '/legal/terms-of-service/' | locale_url | default('/legal/terms-of-service/') }}">{{ t.terms_of_service }}</a>
+                <a href="{{ '/legal/privacy-policy/' | safe_locale_url(lang) }}">{{ t.privacy_policy }}</a>
+                <a href="{{ '/legal/terms-of-service/' | safe_locale_url(lang) }}">{{ t.terms_of_service }}</a>
             </div>
         </div>
     </div>

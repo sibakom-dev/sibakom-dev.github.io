@@ -1,6 +1,6 @@
 <header class="header">
     <div class="container navbar">
-        <a href="{{ '/' | locale_url }}" class="nav-brand">
+        <a href="{{ '/' | safe_locale_url }}" class="nav-brand">
             <img src="/assets/images/Sibakom_Logo.png" alt="SIBAKOM Logo">
         </a>
 
@@ -12,14 +12,20 @@
 
         <nav class="nav-menu">
             <ul class="nav-links">
-                <li class="nav-item {% if page.url == '/id/' or page.url == '/en/' or page.url == '/fr/' %}active{% endif %}"><a href="{{ '/' | locale_url }}">Home</a></li>
+                <li class="nav-item {% if page.url == '/id/' or page.url == '/en/' or page.url == '/fr/' %}active{% endif %}"><a href="{{ '/' | safe_locale_url }}">Home</a></li>
                 {% set current_lang = page.lang | default("en") %}
                 <li class="nav-item dropdown {% if '/about/' in page.url %}active{% endif %}">
-                    <a href="{{ '/about/' | locale_url }}" style="display: flex; align-items: center; gap: 4px;">About Us <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></a>
+                    <a href="{{ '/about/' | safe_locale_url }}" style="display: flex; align-items: center; gap: 4px;">About Us <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></a>
                     {% set spec_children = collections.all | getDirectChildren('/' ~ current_lang ~ '/about/specializations/') | sortByTitle %}
+                    {% set spec_overview_url = '/about/specialization/' | safe_locale_url(current_lang) %}
+                    {% for item in collections.all %}
+                        {% if item.url == '/' ~ current_lang ~ '/about/specializations/' %}
+                            {% set spec_overview_url = item.url %}
+                        {% endif %}
+                    {% endfor %}
                     <ul class="dropdown-menu">
                         <li class="dropdown-item {% if spec_children | length > 0 %}has-submenu{% endif %}">
-                            <a href="{{ '/about/specialization/' | locale_url }}">
+                            <a href="{{ '/about/specialization/' | safe_locale_url }}">
                                 <span>Specialization</span>
                                 {% if spec_children | length > 0 %}
                                 <svg class="submenu-arrow" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
@@ -27,18 +33,18 @@
                             </a>
                             {% if spec_children | length > 0 %}
                             <ul class="dropdown-submenu">
-                                <li class="dropdown-item"><a href="{{ '/about/specializations/' | locale_url }}"><span>Overview</span></a></li>
+                                <li class="dropdown-item"><a href="{{ spec_overview_url }}"><span>Overview</span></a></li>
                                 {% for sub in spec_children %}
                                 <li class="dropdown-item"><a href="{{ sub.url }}"><span>{{ sub.data.title }}</span></a></li>
                                 {% endfor %}
                             </ul>
                             {% endif %}
                         </li>
-                        <li class="dropdown-item"><a href="{{ '/about/strategic-partners/' | locale_url }}"><span>Strategic Partner</span></a></li>
+                        <li class="dropdown-item"><a href="{{ '/about/strategic-partners/' | safe_locale_url }}"><span>Strategic Partner</span></a></li>
                     </ul>
                 </li>
                 <li class="nav-item dropdown {% if '/services/' in page.url %}active{% endif %}">
-                    <a href="{{ '/services/' | locale_url }}" style="display: flex; align-items: center; gap: 4px;">Services & Products <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></a>
+                    <a href="{{ '/services/' | safe_locale_url }}" style="display: flex; align-items: center; gap: 4px;">Services & Products <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></a>
                     {% set header_services = collections.all | getDirectChildren('/' ~ current_lang ~ '/services/') | sortByTitle %}
                     {% set has_parent_groups = false %}
                     {% set has_leaf_services = false %}
@@ -78,14 +84,14 @@
                         {% endfor %}
                     </ul>
                 </li>
-                <li class="nav-item {% if '/projects/' in page.url %}active{% endif %}"><a href="{{ '/projects/' | locale_url }}">Project Profile</a></li>
-                <li class="nav-item {% if '/newsroom/' in page.url %}active{% endif %}"><a href="{{ '/newsroom/' | locale_url }}">Newsroom</a></li>
+                <li class="nav-item {% if '/projects/' in page.url %}active{% endif %}"><a href="{{ '/projects/' | safe_locale_url }}">Project Profile</a></li>
+                <li class="nav-item {% if '/newsroom/' in page.url %}active{% endif %}"><a href="{{ '/newsroom/' | safe_locale_url }}">Newsroom</a></li>
             </ul>
 
             <div class="nav-utilities">
-                <li class="nav-item contact-item"><a href="{{ '/contact/' | locale_url }}" class="btn-contact">Contact Us</a></li>
+                <li class="nav-item contact-item"><a href="{{ '/contact/' | safe_locale_url }}" class="btn-contact">Contact Us</a></li>
                 <li class="nav-item search-item">
-                    <a href="{{ '/search/' | locale_url }}" aria-label="Search">
+                    <a href="{{ '/search/' | safe_locale_url }}" aria-label="Search">
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
                     </a>
                 </li>

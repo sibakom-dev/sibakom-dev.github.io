@@ -58,6 +58,28 @@ module.exports = function (eleventyConfig) {
     return text.slice(0, length).trim() + "...";
   });
 
+  eleventyConfig.addFilter("safe_locale_url", function(url, langOverride) {
+    if (!url || typeof url !== "string") return "#";
+    const trimmed = url.trim();
+    if (!trimmed || trimmed === "#" || /^(https?:|mailto:|tel:|\/\/)/i.test(trimmed)) {
+      return trimmed || "#";
+    }
+    const clean = trimmed.startsWith("/") ? trimmed : `/${trimmed}`;
+    const lang = langOverride || this.page?.lang || (this.ctx && this.ctx.page && this.ctx.page.lang) || "en";
+    const originalLocaleUrl = eleventyConfig.getFilter("locale_url");
+    if (typeof originalLocaleUrl === "function") {
+      try {
+        return originalLocaleUrl.call(this, clean, langOverride);
+      } catch (e) {
+        // Fallback gracefully if target localized file does not exist
+      }
+    }
+    if (/^\/(en|id|fr)(\/|$)/i.test(clean)) {
+      return clean;
+    }
+    return `/${lang}${clean === "/" ? "/" : clean}`;
+  });
+
   eleventyConfig.ignores.add("src/**/.sveltia-tmp-*");
   eleventyConfig.ignores.add("src/search.json.11ty.js");
 

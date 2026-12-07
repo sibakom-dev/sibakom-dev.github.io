@@ -5,7 +5,7 @@ layout: layouts/base.njk
 {% set banner_img = heroImage | default(image, true) %}
 {% if banner_img %}
 <div class="hero-banner" style="width: 100%; height: 40vh; min-height: 300px; max-height: 500px; overflow: hidden; position: relative; margin-top: 80px;">
-    <img src="{{ banner_img }}" alt="{{ title }}" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+    <img src="{{ banner_img | replace(' ', '%20') }}" alt="{{ title }}" style="width: 100%; height: 100%; object-fit: cover; display: block;">
 </div>
 {% endif %}
 
@@ -34,13 +34,13 @@ layout: layouts/base.njk
                     {{ sec.text | safe }}
                     {% if sec.link %}
                     <div style="margin-top: var(--spacing-md);">
-                        <a href="{{ sec.link | locale_url }}" class="btn btn-secondary">{{ sec.link_text | default('Learn More') }}</a>
+                        <a href="{{ sec.link | safe_locale_url }}" class="btn btn-secondary">{{ sec.link_text | default('Learn More') }}</a>
                     </div>
                     {% endif %}
                 </div>
                 {% if sec.image %}
                 <div class="zigzag-image">
-                    <img src="{{ sec.image }}" alt="{{ sec.title }}">
+                    <img src="{{ sec.image | replace(' ', '%20') }}" alt="{{ sec.title }}">
                 </div>
                 {% endif %}
             </div>
@@ -51,10 +51,10 @@ layout: layouts/base.njk
         {% if grid_cards and grid_cards.length > 0 %}
         <div class="grid grid-3 gap-md" style="margin-top: var(--spacing-xl);">
             {% for card in grid_cards %}
-            <a href="{{ card.link | default('#') | locale_url }}" class="project-card" style="text-decoration: none; color: inherit;">
+            <a href="{{ card.link | default('#') | safe_locale_url }}" class="project-card" style="text-decoration: none; color: inherit;">
                 <div class="project-img-wrapper">
                     {% if card.tag %}<span class="project-tag">{{ card.tag }}</span>{% endif %}
-                    <img src="{{ card.image | default('/assets/images/placeholder.jpg', true) }}" alt="{{ card.title }}" class="project-img">
+                    <img src="{{ card.image | default('/assets/images/placeholder.jpg', true) | replace(' ', '%20') }}" alt="{{ card.title }}" class="project-img">
                 </div>
                 <div class="project-content">
                     <h3 class="project-title">{{ card.title }}</h3>
@@ -84,7 +84,7 @@ layout: layouts/base.njk
                 <a href="{{ item.url }}" class="project-card" style="text-decoration: none; color: inherit;">
                     <div class="project-img-wrapper">
                         {% if item.data.tag %}<span class="project-tag">{{ item.data.tag }}</span>{% endif %}
-                        <img src="{{ item.data.image | default(item.data.heroImage, true) | default('/assets/images/placeholder.jpg', true) }}" alt="{{ item.data.title }}" class="project-img">
+                        <img src="{{ item.data.image | default(item.data.heroImage, true) | default('/assets/images/placeholder.jpg', true) | replace(' ', '%20') }}" alt="{{ item.data.title }}" class="project-img">
                     </div>
                     <div class="project-content">
                         <h3 class="project-title">{{ item.data.title }}</h3>

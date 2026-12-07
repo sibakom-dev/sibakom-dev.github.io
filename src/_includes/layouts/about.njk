@@ -1,13 +1,15 @@
 ---
 layout: layouts/base.njk
 ---
-{% if heroImage %}
+{% set current_lang = page.lang | default("en") %}
+{% set banner_img = heroImage | default(image, true) %}
+{% if banner_img %}
 <div class="hero-banner" style="width: 100%; height: 40vh; min-height: 300px; max-height: 500px; overflow: hidden; position: relative; margin-top: 80px;">
-    <img src="{{ heroImage }}" alt="{{ title }}" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+    <img src="{{ banner_img | replace(' ', '%20') }}" alt="{{ title }}" style="width: 100%; height: 100%; object-fit: cover; display: block;">
 </div>
 {% endif %}
 
-<section class="section" style="{% if not heroImage %}padding-top: 120px;{% else %}padding-top: var(--spacing-xl);{% endif %} min-height: 50vh;">
+<section class="section" style="{% if not banner_img %}padding-top: 120px;{% else %}padding-top: var(--spacing-xl);{% endif %} min-height: 50vh;">
     <div class="container">
         <div class="section-header text-center" style="margin-bottom: 4rem;">
             {% if subtitle %}<span class="section-subtitle">{{ subtitle }}</span>{% endif %}
@@ -18,33 +20,68 @@ layout: layouts/base.njk
         </div>
 
         {% if page.fileSlug == 'about' or page.fileSlug == '' %}
+        {% set spec_page = null %}
+        {% set partner_page = null %}
+        {% for item in collections.all %}
+            {% if item.url == '/' ~ current_lang ~ '/about/specialization/' %}
+                {% set spec_page = item %}
+            {% elif item.url == '/' ~ current_lang ~ '/about/strategic-partners/' %}
+                {% set partner_page = item %}
+            {% endif %}
+        {% endfor %}
+        {% set spec_img = (spec_page.data.image if spec_page and spec_page.data.image else (spec_page.data.heroImage if spec_page and spec_page.data.heroImage else '/assets/images/MAWS 1.png')) %}
+        {% set partner_img = (partner_page.data.image if partner_page and partner_page.data.image else (partner_page.data.heroImage if partner_page and partner_page.data.heroImage else '/assets/images/Sibakom_Hero_Banner.png')) %}
+
+        {% if current_lang == 'id' %}
+            {% set discover_title = 'Pelajari Lebih Lanjut' %}
+            {% set see_more_label = 'Selengkapnya' %}
+            {% set default_spec_title = 'Spesialisasi' %}
+            {% set default_spec_desc = 'Jelajahi bidang keahlian dan integrasi sistem meteorologi kami.' %}
+            {% set default_partner_title = 'Mitra Strategis' %}
+            {% set default_partner_desc = 'Kenali mitra teknologi global yang bekerja sama dengan kami.' %}
+        {% elif current_lang == 'fr' %}
+            {% set discover_title = 'En Savoir Plus' %}
+            {% set see_more_label = 'Voir Plus' %}
+            {% set default_spec_title = 'Spécialisations' %}
+            {% set default_spec_desc = 'Découvrez nos domaines d’expertise et d’intégration météorologique.' %}
+            {% set default_partner_title = 'Partenaires Stratégiques' %}
+            {% set default_partner_desc = 'Découvrez les entreprises mondiales avec lesquelles nous collaborons.' %}
+        {% else %}
+            {% set discover_title = 'Discover More' %}
+            {% set see_more_label = 'See More' %}
+            {% set default_spec_title = 'Specialization' %}
+            {% set default_spec_desc = 'Explore our company field specification work, what we can do and what we will do.' %}
+            {% set default_partner_title = 'Strategic Partner' %}
+            {% set default_partner_desc = 'Discover the world-class companies that we have deep partnership with for our environmental projects.' %}
+        {% endif %}
+
         <div class="about-cta-section" style="margin-top: 6rem; padding-top: 4rem; border-top: 2px solid var(--color-border); max-width: 1000px; margin-inline: auto;">
-            <h2 style="text-align: center; font-family: var(--font-heading); font-size: 2.5rem; color: var(--color-primary-dark); margin-bottom: 3rem;">Discover More</h2>
+            <h2 style="text-align: center; font-family: var(--font-heading); font-size: 2.5rem; color: var(--color-primary-dark); margin-bottom: 3rem;">{{ discover_title }}</h2>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
                 <!-- Specialization -->
-                <a href="{{ '/about/specialization/' | locale_url }}" class="about-cta-card" style="display: flex; flex-direction: column; text-decoration: none; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-md); transition: transform 0.3s ease, box-shadow 0.3s ease; background: var(--color-surface);" onmouseover="this.style.transform='translateY(-10px)'; this.style.boxShadow='var(--shadow-xl)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='var(--shadow-md)';">
+                <a href="{{ '/about/specialization/' | safe_locale_url }}" class="about-cta-card" style="display: flex; flex-direction: column; text-decoration: none; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-md); transition: transform 0.3s ease, box-shadow 0.3s ease; background: var(--color-surface);" onmouseover="this.style.transform='translateY(-10px)'; this.style.boxShadow='var(--shadow-xl)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='var(--shadow-md)';">
                     <div style="width: 100%; height: 250px; overflow: hidden;">
-                        <img src="/assets/images/MAWS 1.png" alt="Specialization" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" onmouseover="this.style.transform='scale(1.1)';" onmouseout="this.style.transform='scale(1)'">
+                        <img src="{{ spec_img | replace(' ', '%20') }}" alt="{{ spec_page.data.title | default(default_spec_title) }}" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" onmouseover="this.style.transform='scale(1.1)';" onmouseout="this.style.transform='scale(1)'">
                     </div>
                     <div style="padding: 2rem; display: flex; flex-direction: column; flex-grow: 1;">
-                        <h3 style="font-family: var(--font-heading); font-size: 1.5rem; color: var(--color-primary); margin-bottom: 1rem;">Specialization</h3>
-                        <p style="color: var(--color-text-muted); line-height: 1.6; margin-bottom: 1.5rem; flex-grow: 1;">Explore our company field specification work, what we can do and what we will do.</p>
+                        <h3 style="font-family: var(--font-heading); font-size: 1.5rem; color: var(--color-primary); margin-bottom: 1rem;">{{ spec_page.data.title | default(default_spec_title) }}</h3>
+                        <p style="color: var(--color-text-muted); line-height: 1.6; margin-bottom: 1.5rem; flex-grow: 1;">{{ spec_page.data.description | default(default_spec_desc, true) }}</p>
                         <span style="display: inline-flex; align-items: center; gap: 0.5rem; color: var(--color-secondary); font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.875rem;">
-                            See More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                            {{ see_more_label }} <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
                         </span>
                     </div>
                 </a>
 
                 <!-- Strategic Partner -->
-                <a href="{{ '/about/strategic-partners/' | locale_url }}" class="about-cta-card" style="display: flex; flex-direction: column; text-decoration: none; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-md); transition: transform 0.3s ease, box-shadow 0.3s ease; background: var(--color-surface);" onmouseover="this.style.transform='translateY(-10px)'; this.style.boxShadow='var(--shadow-xl)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='var(--shadow-md)';">
+                <a href="{{ '/about/strategic-partners/' | safe_locale_url }}" class="about-cta-card" style="display: flex; flex-direction: column; text-decoration: none; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-md); transition: transform 0.3s ease, box-shadow 0.3s ease; background: var(--color-surface);" onmouseover="this.style.transform='translateY(-10px)'; this.style.boxShadow='var(--shadow-xl)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='var(--shadow-md)';">
                     <div style="width: 100%; height: 250px; overflow: hidden;">
-                        <img src="/assets/images/Sibakom_Hero_Banner.png" alt="Strategic Partner" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" onmouseover="this.style.transform='scale(1.1)';" onmouseout="this.style.transform='scale(1)'">
+                        <img src="{{ partner_img | replace(' ', '%20') }}" alt="{{ partner_page.data.title | default(default_partner_title) }}" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" onmouseover="this.style.transform='scale(1.1)';" onmouseout="this.style.transform='scale(1)'">
                     </div>
                     <div style="padding: 2rem; display: flex; flex-direction: column; flex-grow: 1;">
-                        <h3 style="font-family: var(--font-heading); font-size: 1.5rem; color: var(--color-primary); margin-bottom: 1rem;">Strategic Partner</h3>
-                        <p style="color: var(--color-text-muted); line-height: 1.6; margin-bottom: 1.5rem; flex-grow: 1;">Discover the world-class companies that we have deep partnership with for our environmental projects.</p>
+                        <h3 style="font-family: var(--font-heading); font-size: 1.5rem; color: var(--color-primary); margin-bottom: 1rem;">{{ partner_page.data.title | default(default_partner_title) }}</h3>
+                        <p style="color: var(--color-text-muted); line-height: 1.6; margin-bottom: 1.5rem; flex-grow: 1;">{{ partner_page.data.description | default(default_partner_desc, true) }}</p>
                         <span style="display: inline-flex; align-items: center; gap: 0.5rem; color: var(--color-secondary); font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.875rem;">
-                            See More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                            {{ see_more_label }} <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
                         </span>
                     </div>
                 </a>
