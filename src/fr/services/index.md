@@ -1,7 +1,9 @@
 ---
 layout: layouts/index_page.njk
 title: Services & Products
-heroImage: /assets/images/pages/engineering-team.jpg
+image: ''
+heroImage: ''
+description: ''
+sections: []
+grid_cards: []
 ---
-
-
