@@ -5,9 +5,11 @@ tag: Maritim
 client: Lembaga Riset Kelautan
 location: Samudra Hindia
 technology: Pelampung Drifter Laut, Telemetri Satelit CLS Argos
-heroImage: /assets/images/pages/ocean-buoy.jpg
-image: /assets/images/pages/ocean-buoy.jpg
+image: ''
+heroImage: ''
 description: Penerapan pelampung drifter laut berpelacak satelit untuk memantau suhu permukaan laut, tekanan barometrik, dan arus laut.
+sections: []
+grid_cards: []
 ---
 
 ### Ringkasan Proyek

@@ -5,9 +5,11 @@ tag: Maritime
 client: Marine Research Institute
 location: Indian Ocean
 technology: Ocean Drifter Buoys, CLS Argos Telemetry
-heroImage: /assets/images/pages/ocean-buoy.jpg
-image: /assets/images/pages/ocean-buoy.jpg
+image: ''
+heroImage: ''
 description: Open-ocean deployment of satellite-tracked drifter buoys capturing Sea Surface Temperature, barometric pressure, and surface currents.
+sections: []
+grid_cards: []
 ---
 
 ### Project Overview

@@ -5,9 +5,11 @@ tag: Maritime
 client: Institut de Recherche Marine
 location: Océan Indien
 technology: Bouées Dérivantes, Télémétrie CLS Argos
-heroImage: /assets/images/pages/ocean-buoy.jpg
-image: /assets/images/pages/ocean-buoy.jpg
+image: ''
+heroImage: ''
 description: Déploiement de bouées dérivantes suivies par satellite mesurant SST, pression barométrique et courants de surface.
+sections: []
+grid_cards: []
 ---
 
 ### Aperçu du Projet
