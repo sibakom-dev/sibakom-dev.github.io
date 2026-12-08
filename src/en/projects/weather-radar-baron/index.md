@@ -5,8 +5,8 @@ tag: Weather Radar
 client: BMKG
 location: Indonesia
 technology: Baron Weather Radar Systems, Baron Lynx Analytics
-image: ''
-heroImage: ''
+image: /assets/images/pasted-image-1781166678794.png
+heroImage: /assets/images/radar surabaya 4.jpeg
 description: Nation-wide integration and modernization of Baron dual-polarization weather radar systems and severe weather analytics for BMKG across Indonesia.
 sections: []
 grid_cards: []

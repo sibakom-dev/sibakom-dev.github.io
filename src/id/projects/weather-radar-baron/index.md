@@ -5,8 +5,8 @@ tag: Radar Cuaca
 client: BMKG
 location: Indonesia
 technology: Sistem Radar Cuaca Baron, Analitik Baron Lynx
-image: ''
-heroImage: ''
+image: /assets/images/pasted-image-1781166678794.png
+heroImage: /assets/images/radar surabaya 4.jpeg
 description: Integrasi dan modernisasi sistem radar cuaca Doppler dual-polarisasi Baron serta analitik cuaca ekstrem untuk BMKG di seluruh Indonesia.
 sections: []
 grid_cards: []
