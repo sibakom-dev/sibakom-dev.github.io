@@ -1,10 +1,12 @@
 ---
 layout: layouts/page.njk
 title: Nos Spécialisations
+description: 'Intégration complète de systèmes météorologiques : ingénierie radar Doppler, météorologie maritime et calcul haute performance (HPC).'
+image: ''
+heroImage: ''
+sections: []
+grid_cards: []
 subtitle: Expertise Métier
-description: "Intégration complète de systèmes météorologiques : ingénierie radar Doppler, météorologie maritime et calcul haute performance (HPC)."
-heroImage: /assets/images/pages/engineering-team.jpg
-image: /assets/images/pages/engineering-team.jpg
 ---
 
 ### Maîtriser l'Observation Environnementale

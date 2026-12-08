@@ -1,10 +1,12 @@
 ---
 layout: layouts/page.njk
 title: Spesialisasi Kami
-subtitle: Keahlian Domain
 description: Integrasi sistem meteorologi menyeluruh meliputi rekayasa radar Doppler, observasi kelautan, dan infrastruktur HPC NWP.
-heroImage: /assets/images/pages/engineering-team.jpg
-image: /assets/images/pages/engineering-team.jpg
+image: ''
+heroImage: ''
+sections: []
+grid_cards: []
+subtitle: Keahlian Domain
 ---
 
 ### Menguasai Sistem Observasi Lingkungan

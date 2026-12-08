@@ -1,10 +1,12 @@
 ---
 layout: layouts/page.njk
 title: Specializations
-subtitle: Domain Expertise
 description: End-to-end meteorological system integration across Doppler radar engineering, marine observation, and High-Performance Computing (HPC).
-heroImage: /assets/images/pages/engineering-team.jpg
-image: /assets/images/pages/engineering-team.jpg
+image: ''
+heroImage: ''
+sections: []
+grid_cards: []
+subtitle: Domain Expertise
 ---
 
 ### Mastering Environmental Observation
