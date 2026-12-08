@@ -1,10 +1,10 @@
 ---
 layout: layouts/page.njk
 title: Strategic Partnerships
-subtitle: Global Network
 description: Collaborating with BMKG and global leaders including Baron Weather, CLS, Raymetrics, and Sterela to deliver reliable environmental intelligence.
-heroImage: /assets/images/pages/corporate-building.jpg
-image: /assets/images/pages/corporate-building.jpg
+image: ''
+heroImage: ''
+subtitle: Global Network
 ---
 
 ### Collaborating with the Best

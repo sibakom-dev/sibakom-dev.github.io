@@ -1,10 +1,10 @@
 ---
 layout: layouts/page.njk
 title: Kemitraan Strategis
-subtitle: Jaringan Global
 description: Berkolaborasi bersama BMKG serta pemimpin teknologi dunia seperti Baron Weather, CLS, Raymetrics, dan Sterela.
-heroImage: /assets/images/pages/corporate-building.jpg
-image: /assets/images/pages/corporate-building.jpg
+image: ''
+heroImage: ''
+subtitle: Jaringan Global
 ---
 
 ### Berkolaborasi dengan yang Terbaik

@@ -1,10 +1,10 @@
 ---
 layout: layouts/page.njk
 title: Partenariats Stratégiques
-subtitle: Réseau Mondial
 description: Collaboration avec la BMKG et les leaders mondiaux Baron Weather, CLS, Raymetrics et Sterela.
-heroImage: /assets/images/pages/corporate-building.jpg
-image: /assets/images/pages/corporate-building.jpg
+image: ''
+heroImage: ''
+subtitle: Réseau Mondial
 ---
 
 ### Collaborer avec les Meilleurs
