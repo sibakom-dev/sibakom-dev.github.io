@@ -5,8 +5,8 @@ tag: Infrastructure
 client: BMKG
 location: Jakarta
 technology: High-Performance Computing (HPC) Cluster, Coupled Marine Modeling
-image: ''
-heroImage: ''
+image: /assets/images/WhatsApp Image 2026-07-07 at 10.27.02 AM.jpeg
+heroImage: /assets/images/foto infrastruktur .jpeg
 description: Installation and configuration of High-Performance Computing infrastructure powering BMKG's Maritime Meteorological System (MMS).
 sections: []
 grid_cards: []

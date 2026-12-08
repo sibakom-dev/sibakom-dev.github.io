@@ -5,8 +5,8 @@ tag: Infrastruktur
 client: BMKG
 location: Jakarta
 technology: Klaster High-Performance Computing (HPC), Pemodelan Maritim Terkopel
-image: ''
-heroImage: ''
+image: /assets/images/WhatsApp Image 2026-07-07 at 10.27.02 AM.jpeg
+heroImage: /assets/images/foto infrastruktur .jpeg
 description: Instalasi dan konfigurasi infrastruktur komputasi berkinerja tinggi (HPC) yang menggerakkan sistem Maritime Meteorological System (MMS) BMKG.
 sections: []
 grid_cards: []
