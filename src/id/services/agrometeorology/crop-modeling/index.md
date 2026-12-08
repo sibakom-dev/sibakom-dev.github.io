@@ -1,9 +1,11 @@
 ---
 layout: layouts/page.njk
 title: Pemodelan Tanaman (Crop Modeling)
+image: /assets/images/Sibakom (25)-1.png
+heroImage: /assets/images/Sibakom (26).png
 description: Prakiraan hasil panen berbasis data, analisis evapotranspirasi, pemantauan kelembapan tanah, dan panduan irigasi presisi.
-heroImage: /assets/images/pages/precision-agriculture.jpg
-image: /assets/images/pages/precision-agriculture.jpg
+sections: []
+grid_cards: []
 ---
 
 ### Mengubah Telemetri Iklim Mikro Menjadi Kecerdasan Panen

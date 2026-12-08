@@ -1,9 +1,11 @@
 ---
 layout: layouts/page.njk
 title: Modélisation des Cultures
+image: /assets/images/Sibakom (25)-1.png
+heroImage: /assets/images/Sibakom (26).png
 description: Prévision des rendements agricoles, calcul d'évapotranspiration, suivi de l'humidité racinaire et pilotage de l'irrigation de précision.
-heroImage: /assets/images/pages/precision-agriculture.jpg
-image: /assets/images/pages/precision-agriculture.jpg
+sections: []
+grid_cards: []
 ---
 
 ### Transformer la Télémétrie Microclimatique en Décisions Agronomiques

@@ -1,9 +1,11 @@
 ---
 layout: layouts/page.njk
 title: Crop Modeling
+image: /assets/images/Sibakom (25)-1.png
+heroImage: /assets/images/Sibakom (26).png
 description: Data-driven crop yield forecasting, growing degree day analytics, evapotranspiration tracking, and precision irrigation guidance.
-heroImage: /assets/images/pages/precision-agriculture.jpg
-image: /assets/images/pages/precision-agriculture.jpg
+sections: []
+grid_cards: []
 ---
 
 ### Turning Micro-Climate Telemetry into Yield Intelligence
