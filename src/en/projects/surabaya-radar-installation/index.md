@@ -5,9 +5,11 @@ tag: Weather Radar
 client: BMKG
 location: Surabaya, East Java
 technology: C-Band Weather Radar, Dual-Polarization
-heroImage: /assets/images/pages/surabaya-radar-dome.jpg
-image: /assets/images/pages/surabaya-radar-dome.jpg
+image: ''
+heroImage: ''
 description: Deployment of a state-of-the-art C-Band dual-polarization weather radar in Surabaya expanding BMKG's East Java coverage.
+sections: []
+grid_cards: []
 ---
 
 ### Project Overview
