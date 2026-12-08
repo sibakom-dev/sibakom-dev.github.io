@@ -5,9 +5,11 @@ tag: Infrastructure
 client: BMKG
 location: Jakarta
 technology: Grappe de Calcul HPC, Modélisation Marine Couplée
-heroImage: /assets/images/pages/weather-supercomputer.jpg
-image: /assets/images/pages/weather-supercomputer.jpg
+image: ''
+heroImage: ''
 description: Déploiement de l'infrastructure de calcul haute performance (HPC) pour le système météorologique maritime (MMS) de la BMKG.
+sections: []
+grid_cards: []
 ---
 
 ### Aperçu du Projet
