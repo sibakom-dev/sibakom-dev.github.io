@@ -5,9 +5,11 @@ tag: Systèmes de Diffusion
 client: BMKG
 location: Jakarta
 technology: Studio Virtuel, Graphismes Météo Baron Lynx
-image: ''
-heroImage: ''
+image: /assets/images/MBS 1.jpeg
+heroImage: /assets/images/badan meteorologi.png
 description: Studio de diffusion météorologique clé en main intégrant incrustation virtuelle sur fond vert et visualisation temps réel Baron Lynx pour la BMKG à Jakarta.
+sections: []
+grid_cards: []
 ---
 
 ### Aperçu du Projet

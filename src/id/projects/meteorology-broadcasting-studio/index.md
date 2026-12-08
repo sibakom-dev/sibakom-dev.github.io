@@ -5,9 +5,11 @@ tag: Sistem Penyiaran
 client: BMKG
 location: Jakarta
 technology: Studio Virtual, Grafis Cuaca Baron Lynx
-image: ''
-heroImage: ''
+image: /assets/images/MBS 1.jpeg
+heroImage: /assets/images/badan meteorologi.png
 description: Pembangunan studio penyiaran meteorologi siap pakai dengan teknologi virtual green-screen dan visualisasi cuaca waktu nyata Baron Lynx untuk BMKG Jakarta.
+sections: []
+grid_cards: []
 ---
 
 ### Ringkasan Proyek

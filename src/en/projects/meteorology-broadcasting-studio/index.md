@@ -5,9 +5,11 @@ tag: Broadcast Systems
 client: BMKG
 location: Jakarta
 technology: Virtual Studio, Baron Lynx Weather Graphics
-image: ''
-heroImage: ''
+image: /assets/images/MBS 1.jpeg
+heroImage: /assets/images/badan meteorologi.png
 description: Turnkey meteorological broadcast studio featuring virtual green-screen rendering and real-time Baron Lynx weather visualization for BMKG Jakarta.
+sections: []
+grid_cards: []
 ---
 
 ### Project Overview
