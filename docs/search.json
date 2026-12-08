@@ -145,11 +145,6 @@
     "content": "Project Overview SIBAKOM engineered and delivered a comprehensive data center infrastructure modernization project for BMKG in Jakarta, supporting continuous 24/7 ingestion and processing of national weather radar, satellite, and NWP model workloads. Scope of Work Precision Thermal &amp; Chiller Infrastructure: Deployed redundant CRAC/in-row cooling and chiller loops engineered for continuous trop..."
   },
   {
-    "title": "Ocean Data Drifter Deployment",
-    "url": "/en/projects/drifter-deployment/",
-    "content": "Project Overview SIBAKOM executed a wide-area deployment of autonomous ocean drifter buoys across strategic Indian Ocean corridors, establishing continuous real-time oceanographic telemetry to strengthen tropical cyclone forecasting and maritime safety. Scope of Work Provisioning and pre-deployment calibration of ruggedized ocean drifter buoys. Integration of CLS Argos and Iridium satellite teleme..."
-  },
-  {
     "title": "Surabaya C-Band Dual-Polarization Weather Radar",
     "url": "/en/projects/gsdfsdf/",
     "content": "Empowering Nation’s Weather Resilience through Precision Technology As a leading System Integrator for Meteorological Solutions in Indonesia, SIBAKOM continuously delivers high-precision meteorological, maritime, and infrastructural technology across the archipelago. In a monumental step toward strengthening Indonesia’s climate resilience, SIBAKOM has successfully completed the deployment and inte..."
@@ -385,11 +380,6 @@
     "content": "Aperçu du Projet SIBAKOM a conçu et livré la modernisation de l'infrastructure du centre de données de la BMKG à Jakarta pour assurer le traitement continu 24/7 des flux radar, satellitaires et NWP. Périmètre d'Intervention Refroidissement de Précision : Déploiement de boucles chiller et unités CRAC/in-row redondantes. Protection Incendie par Agent Propre : Intégration FM-200 et détection précoce..."
   },
   {
-    "title": "Déploiement de Bouées Dérivantes Océaniques",
-    "url": "/fr/projects/drifter-deployment/",
-    "content": "Aperçu du Projet SIBAKOM a déployé des bouées dérivantes autonomes dans l'Océan Indien afin de fournir une télémétrie océanographique continue pour la prévision cyclonique et la sécurité maritime. Périmètre d'Intervention Étalonnage et déploiement de bouées dérivantes durcies pour la haute mer. Télémétrie satellitaire continue via CLS Argos et Iridium. Intégration temps réel de la SST, des courant..."
-  },
-  {
     "title": "Surabaya C-Band Dual-Polarization Weather Radar",
     "url": "/fr/projects/gsdfsdf/",
     "content": "Empowering Nation’s Weather Resilience through Precision Technology As a leading System Integrator for Meteorological Solutions in Indonesia, SIBAKOM continuously delivers high-precision meteorological, maritime, and infrastructural technology across the archipelago. In a monumental step toward strengthening Indonesia’s climate resilience, SIBAKOM has successfully completed the deployment and inte..."
@@ -623,11 +613,6 @@
     "title": "Infrastruktur Pusat Data (Data Center)",
     "url": "/id/projects/data-center-infrastructure/",
     "content": "Ringkasan Proyek SIBAKOM merancang dan menyelesaikan proyek modernisasi infrastruktur pusat data untuk BMKG di Jakarta guna mendukung penyerapan dan pemrosesan data radar cuaca, satelit, serta model NWP nasional secara terus-menerus 24/7. Ruang Lingkup Pekerjaan Infrastruktur Termal &amp; Chiller Presisi: Pemasangan unit CRAC/in-row dan sirkuit chiller redundan untuk pembuangan panas klaster HPC d..."
-  },
-  {
-    "title": "Penerapan Pelampung Drifter Laut",
-    "url": "/id/projects/drifter-deployment/",
-    "content": "Ringkasan Proyek SIBAKOM melaksanakan penerapan pelampung drifter otonom di jalur strategis Samudra Hindia guna menghadirkan telemetri oseanografi real-time bagi peningkatan akurasi prakiraan siklon tropis dan keselamatan pelayaran. Ruang Lingkup Pekerjaan Penyediaan dan kalibrasi pra-penerapan pelampung drifter laut tahan cuaca ekstrem. Integrasi telemetri satelit CLS Argos dan Iridium untuk pela..."
   },
   {
     "title": "Surabaya C-Band Dual-Polarization Weather Radar",
