@@ -1,9 +1,9 @@
 ---
 layout: layouts/page.njk
 title: Radar S-Band
+image: ''
+heroImage: ''
 description: Radar cuaca dual-polarisasi jarak jauh 2–4 GHz untuk konveksi tropis lebat dengan jangkauan hingga 400 km tanpa pelemahan sinyal hujan.
-heroImage: /assets/images/pages/s-band-radar.jpg
-image: /assets/images/pages/s-band-radar.jpg
 ---
 
 ### Pemantauan Cuaca Ekstrem & Siklon Jarak Jauh

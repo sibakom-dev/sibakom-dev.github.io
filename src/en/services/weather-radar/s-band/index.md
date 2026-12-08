@@ -1,9 +1,9 @@
 ---
 layout: layouts/page.njk
 title: S-Band Radar
+image: ''
+heroImage: ''
 description: Long-range 2–4 GHz dual-polarization weather radar engineered for heavy tropical convection and up to 400 km coverage without rain attenuation.
-heroImage: /assets/images/pages/s-band-radar.jpg
-image: /assets/images/pages/s-band-radar.jpg
 ---
 
 ### Long-Range Severe Weather & Typhoon Surveillance

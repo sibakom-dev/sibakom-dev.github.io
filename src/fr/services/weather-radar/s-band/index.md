@@ -1,9 +1,9 @@
 ---
 layout: layouts/page.njk
 title: Radar Bande S
+image: ''
+heroImage: ''
 description: Radar météorologique longue portée 2–4 GHz à double polarisation offrant jusqu'à 400 km de portée sans atténuation sous pluie tropicale intense.
-heroImage: /assets/images/pages/s-band-radar.jpg
-image: /assets/images/pages/s-band-radar.jpg
 ---
 
 ### Surveillance Longue Portée des Orages & Cyclones
