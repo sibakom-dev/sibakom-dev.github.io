@@ -1,9 +1,11 @@
 ---
 layout: layouts/page.njk
 title: Météorologie Maritime
-image: ''
-heroImage: ''
+image: /assets/images/H8.png
+heroImage: /assets/images/Screenshot 2026-07-08 124757.png
 description: Réseaux de bouées ancrées autonomes, télémétrie Iridium/Argos, prévisions marines couplées et routage des navires.
+sections: []
+grid_cards: []
 ---
 
 Le vaste territoire maritime indonésien exige une intelligence océanographique continue. Nos solutions maritimes protègent les routes commerciales, les plateformes offshore et les populations côtières :

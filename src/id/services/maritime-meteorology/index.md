@@ -1,9 +1,11 @@
 ---
 layout: layouts/page.njk
 title: Meteorologi Maritim
-image: ''
-heroImage: ''
+image: /assets/images/H8.png
+heroImage: /assets/images/Screenshot 2026-07-08 124757.png
 description: Jaringan pelampung tambat otonom, telemetri satelit Iridium/Argos, prakiraan kelautan terkopel, dan perutean kapal untuk perairan Nusantara.
+sections: []
+grid_cards: []
 ---
 
 Wilayah maritim Indonesia yang luas menuntut kecerdasan oseanografi yang andal dan tanpa henti. Terinspirasi oleh standar global CLS dan Baron Services, solusi maritim SIBAKOM melindungi jalur pelayaran, fasilitas energi lepas pantai, serta masyarakat pesisir.
