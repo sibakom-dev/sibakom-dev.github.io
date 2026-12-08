@@ -5,9 +5,11 @@ tag: Radar Météorologique
 client: BMKG
 location: Indonésie
 technology: Systèmes Radar Baron, Analytique Baron Lynx
-heroImage: /assets/images/pages/weather-radar-dome.jpg
-image: /assets/images/pages/weather-radar-dome.jpg
+image: ''
+heroImage: ''
 description: Déploiement et modernisation des systèmes radar Doppler double polarisation Baron et de l'analytique temps violent pour la BMKG en Indonésie.
+sections: []
+grid_cards: []
 ---
 
 ### Aperçu du Projet
