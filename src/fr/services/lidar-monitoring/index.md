@@ -1,9 +1,9 @@
 ---
 layout: layouts/page.njk
 title: Surveillance LiDAR 3D
+image: ''
+heroImage: ''
 description: Systèmes LiDAR 3D à dépolarisation Raymetrics 355 nm pour la détection des cendres volcaniques, la qualité de l'air urbain et le suivi des aérosols.
-heroImage: /assets/images/pages/lidar-laser-beam.jpg
-image: /assets/images/pages/lidar-laser-beam.jpg
 ---
 
 La télédétection par laser (LiDAR) représente l'avant-garde du profilage atmosphérique. En partenariat avec Raymetrics, SIBAKOM déploie des solutions de balayage 3D pour suivre les risques atmosphériques invisibles en temps réel.

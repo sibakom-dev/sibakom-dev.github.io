@@ -1,9 +1,9 @@
 ---
 layout: layouts/page.njk
 title: Maritime Meteorology
+image: ''
+heroImage: ''
 description: Autonomous moored buoy networks, Iridium/Argos telemetry, coupled marine forecasting, and vessel routing systems for Indonesia's waters.
-heroImage: /assets/images/pages/ocean-buoy.jpg
-image: /assets/images/pages/ocean-buoy.jpg
 ---
 
 Indonesia's vast maritime territory requires robust, uninterrupted oceanographic intelligence. Inspired by global leaders like CLS and Baron Services, SIBAKOM’s maritime solutions safeguard shipping lanes, offshore energy platforms, and coastal communities.

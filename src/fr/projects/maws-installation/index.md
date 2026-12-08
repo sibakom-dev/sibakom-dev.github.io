@@ -5,8 +5,8 @@ tag: Météorologie Maritime
 client: Divers Partenaires
 location: Multiples Sites en Indonésie
 technology: Stations Météorologiques Automatiques Maritimes (MAWS)
-heroImage: /assets/images/MAWS.jpeg
 image: /assets/images/MAWS.jpeg
+heroImage: /assets/images/MAWS.jpeg
 description: Déploiement multisite et intégration télémétrique de stations météorologiques automatiques maritimes (MAWS) le long des côtes indonésiennes.
 ---
 
@@ -26,5 +26,4 @@ SIBAKOM a conçu et déployé des stations météorologiques automatiques mariti
 <div class="grid grid-3 gap-sm" style="margin-top: 24px;">
   <img src="/assets/images/MAWS.jpeg" alt="Installation Côtière MAWS" style="border-radius: 8px; width: 100%; height: 200px; object-fit: cover;">
   <img src="/assets/images/MAWS 1.png" alt="Unité de Télémétrie MAWS" style="border-radius: 8px; width: 100%; height: 200px; object-fit: cover;">
-  <img src="/assets/images/pages/ocean-buoy.jpg" alt="Capteurs d'Observation Maritime" style="border-radius: 8px; width: 100%; height: 200px; object-fit: cover;">
 </div>

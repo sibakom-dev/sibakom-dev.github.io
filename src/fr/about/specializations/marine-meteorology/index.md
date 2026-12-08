@@ -2,8 +2,8 @@
 layout: layouts/page.njk
 title: Météorologie Marine
 description: Bouées ancrées offshore, bouées dérivantes, stations côtières Sterela Neptune et prévisions MetOcean pour l'archipel.
-heroImage: /assets/images/pages/ocean-buoy.jpg
-image: /assets/images/pages/ocean-buoy.jpg
+image: ''
+heroImage: ''
 ---
 
 ### Ingénierie d'Observation Marine & Côtière

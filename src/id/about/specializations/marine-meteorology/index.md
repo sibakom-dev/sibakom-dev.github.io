@@ -2,8 +2,8 @@
 layout: layouts/page.njk
 title: Meteorologi Kelautan
 description: Pelampung tambat lepas pantai, drifter laut, stasiun pesisir Sterela Neptune, dan prakiraan MetOcean di perairan Nusantara.
-heroImage: /assets/images/pages/ocean-buoy.jpg
-image: /assets/images/pages/ocean-buoy.jpg
+image: ''
+heroImage: ''
 ---
 
 ### Rekayasa Observasi Kelautan & Pesisir Khusus

@@ -1,9 +1,9 @@
 ---
 layout: layouts/page.njk
 title: Pengumpulan Data Kelautan (Data Gathering)
+image: ''
+heroImage: ''
 description: Pelampung tambat dan drifter laut dalam, pengukur pasang surut akustik, serta AWS kelautan Sterela Neptune dengan telemetri satelit.
-heroImage: /assets/images/pages/ocean-buoy.jpg
-image: /assets/images/pages/ocean-buoy.jpg
 ---
 
 ### Akuisisi Telemetri Kelautan & Pesisir Tanpa Henti

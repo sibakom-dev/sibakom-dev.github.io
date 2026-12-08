@@ -1,9 +1,9 @@
 ---
 layout: layouts/page.njk
 title: Volcanic Ash Dispersion
+image: ''
+heroImage: ''
 description: Depolarization LiDAR volcanic ash plume detection, altitude profiling, and mass concentration analytics for Ring of Fire aviation safety.
-heroImage: /assets/images/pages/lidar-laser-beam.jpg
-image: /assets/images/pages/lidar-laser-beam.jpg
 ---
 
 ### Protecting Aviation Corridors Across the Ring of Fire

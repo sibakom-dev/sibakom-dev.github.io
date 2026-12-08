@@ -1,9 +1,9 @@
 ---
 layout: layouts/page.njk
 title: Dispersi Abu Vulkanik
+image: ''
+heroImage: ''
 description: Deteksi gumpalan abu vulkanik berbasis LiDAR depolarisasi, profil ketinggian, dan analitik konsentrasi massa untuk keselamatan penerbangan.
-heroImage: /assets/images/pages/lidar-laser-beam.jpg
-image: /assets/images/pages/lidar-laser-beam.jpg
 ---
 
 ### Melindungi Koridor Penerbangan di Jalur Cincin Api

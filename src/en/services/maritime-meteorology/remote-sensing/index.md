@@ -1,9 +1,9 @@
 ---
 layout: layouts/page.njk
 title: Remote Sensing Systems
+image: ''
+heroImage: ''
 description: Satellite oceanography, SAR sea-surface wind and wave monitoring, sea-level anomaly tracking, and coastal flood intelligence with CLS.
-heroImage: /assets/images/pages/ocean-buoy.jpg
-image: /assets/images/pages/ocean-buoy.jpg
 ---
 
 ### Spaceborne Ocean & Coastal Monitoring Across the Archipelago

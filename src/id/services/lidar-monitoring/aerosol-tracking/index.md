@@ -1,9 +1,9 @@
 ---
 layout: layouts/page.njk
 title: Pelacakan Aerosol (Aerosol Tracking)
+image: ''
+heroImage: ''
 description: Pemprofilan LiDAR depolarisasi saluran ganda 355p/355s untuk mengklasifikasikan aerosol atmosfer, debu mineral, asap biomassa, dan kabut asap.
-heroImage: /assets/images/pages/lidar-laser-beam.jpg
-image: /assets/images/pages/lidar-laser-beam.jpg
 ---
 
 ### Pemprofilan & Klasifikasi Aerosol 3D Beresolusi Tinggi

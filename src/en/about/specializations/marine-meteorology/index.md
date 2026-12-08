@@ -2,8 +2,8 @@
 layout: layouts/page.njk
 title: Marine Meteorology
 description: Offshore moored buoys, drifting buoys, Sterela Neptune coastal stations, and MetOcean forecasting across archipelagic waters.
-heroImage: /assets/images/pages/ocean-buoy.jpg
-image: /assets/images/pages/ocean-buoy.jpg
+image: ''
+heroImage: ''
 ---
 
 ### Specialized Offshore & Coastal Observation Engineering

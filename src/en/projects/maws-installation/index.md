@@ -5,8 +5,8 @@ tag: Maritime Meteorology
 client: Various
 location: Multiple Sites across Indonesia
 technology: Marine Automatic Weather Stations (MAWS)
-heroImage: /assets/images/MAWS.jpeg
 image: /assets/images/MAWS.jpeg
+heroImage: /assets/images/MAWS.jpeg
 description: Multi-site deployment and telemetry integration of Marine Automatic Weather Stations (MAWS) along strategic Indonesian coastal and port corridors.
 ---
 
@@ -26,5 +26,4 @@ SIBAKOM engineered and deployed Marine Automatic Weather Stations (MAWS) across 
 <div class="grid grid-3 gap-sm" style="margin-top: 24px;">
   <img src="/assets/images/MAWS.jpeg" alt="MAWS Coastal Installation" style="border-radius: 8px; width: 100%; height: 200px; object-fit: cover;">
   <img src="/assets/images/MAWS 1.png" alt="MAWS Telemetry Unit" style="border-radius: 8px; width: 100%; height: 200px; object-fit: cover;">
-  <img src="/assets/images/pages/ocean-buoy.jpg" alt="Marine Observation Sensor Integration" style="border-radius: 8px; width: 100%; height: 200px; object-fit: cover;">
 </div>

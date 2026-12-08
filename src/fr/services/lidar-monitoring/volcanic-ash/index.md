@@ -1,9 +1,9 @@
 ---
 layout: layouts/page.njk
 title: Dispersion des Cendres Volcaniques
+image: ''
+heroImage: ''
 description: Détection des panaches de cendres volcaniques par LiDAR à dépolarisation, altitude des panaches et sécurité aéronautique.
-heroImage: /assets/images/pages/lidar-laser-beam.jpg
-image: /assets/images/pages/lidar-laser-beam.jpg
 ---
 
 ### Sécuriser les Couloirs Aériens sur la Ceinture de Feu

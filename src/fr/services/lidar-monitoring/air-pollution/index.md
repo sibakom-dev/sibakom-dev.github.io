@@ -1,9 +1,9 @@
 ---
 layout: layouts/page.njk
 title: Surveillance de la Pollution de l'Air
+image: ''
+heroImage: ''
 description: Cartographie 3D en temps réel des concentrations PM2.5 et PM10, suivi de la couche limite planétaire et télédétection industrielle.
-heroImage: /assets/images/pages/lidar-laser-beam.jpg
-image: /assets/images/pages/lidar-laser-beam.jpg
 ---
 
 ### Intelligence Atmosphérique Urbaine & Conformité Industrielle

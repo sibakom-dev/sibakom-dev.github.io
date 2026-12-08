@@ -1,9 +1,9 @@
 ---
 layout: layouts/page.njk
 title: Pemantauan Polusi Udara
+image: ''
+heroImage: ''
 description: Pemetaan konsentrasi partikulat PM2.5 dan PM10 secara 3D real-time, pelacakan Lapisan Batas Planet, dan penginderaan emisi industri.
-heroImage: /assets/images/pages/lidar-laser-beam.jpg
-image: /assets/images/pages/lidar-laser-beam.jpg
 ---
 
 ### Kecerdasan Kualitas Udara Perkotaan & Emisi Industri Menyeluruh

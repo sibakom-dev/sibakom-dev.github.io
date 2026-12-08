@@ -1,9 +1,9 @@
 ---
 layout: layouts/page.njk
 title: Collecte de Données Océaniques
+image: ''
+heroImage: ''
 description: Bouées ancrées, flotteurs dérivants, marégraphes acoustiques et stations marines Sterela Neptune avec télémétrie Iridium et Argos.
-heroImage: /assets/images/pages/ocean-buoy.jpg
-image: /assets/images/pages/ocean-buoy.jpg
 ---
 
 ### Acquisition Continue de Télémétrie Marine & Côtière

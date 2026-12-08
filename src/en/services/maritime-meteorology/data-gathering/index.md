@@ -1,9 +1,9 @@
 ---
 layout: layouts/page.njk
 title: Data Gathering
+image: ''
+heroImage: ''
 description: Offshore moored buoys, drifters, acoustic tide gauges, and Sterela Neptune marine AWS delivering real-time telemetry via Iridium and Argos.
-heroImage: /assets/images/pages/ocean-buoy.jpg
-image: /assets/images/pages/ocean-buoy.jpg
 ---
 
 ### Uninterrupted Marine & Coastal Telemetry Acquisition

@@ -1,9 +1,9 @@
 ---
 layout: layouts/page.njk
 title: Air Pollution Monitoring
+image: ''
+heroImage: ''
 description: Real-time 3D PM2.5 and PM10 particulate concentration mapping, Planetary Boundary Layer tracking, and industrial emission remote sensing.
-heroImage: /assets/images/pages/lidar-laser-beam.jpg
-image: /assets/images/pages/lidar-laser-beam.jpg
 ---
 
 ### Full-Column Urban Air Quality & Industrial Emission Intelligence

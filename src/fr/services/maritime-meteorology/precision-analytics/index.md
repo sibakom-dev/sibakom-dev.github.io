@@ -1,9 +1,9 @@
 ---
 layout: layouts/page.njk
 title: Analytique Marine de Précision
+image: ''
+heroImage: ''
 description: Modélisation couplée houle-atmosphère, routage optimisé des navires, alertes offshore par coordonnées et modélisation de dérive.
-heroImage: /assets/images/pages/ocean-buoy.jpg
-image: /assets/images/pages/ocean-buoy.jpg
 ---
 
 ### Intelligence Océanique Opérationnelle

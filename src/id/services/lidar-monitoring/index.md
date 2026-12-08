@@ -1,9 +1,9 @@
 ---
 layout: layouts/page.njk
 title: Pemantauan LiDAR 3D
+image: ''
+heroImage: ''
 description: Sistem pemindaian LiDAR 3D depolarisasi 355 nm Raymetrics untuk deteksi abu vulkanik, profil kualitas udara perkotaan, dan analitik aerosol.
-heroImage: /assets/images/pages/lidar-laser-beam.jpg
-image: /assets/images/pages/lidar-laser-beam.jpg
 ---
 
 _Light Detection and Ranging_ (LiDAR) merupakan garis depan teknologi pemprofilan atmosfer. Bermitra dengan teknologi Raymetrics, SIBAKOM menghadirkan solusi pemindaian 3D untuk melacak bahaya atmosfer secara _real-time_.

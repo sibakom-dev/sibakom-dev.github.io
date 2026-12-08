@@ -1,9 +1,9 @@
 ---
 layout: layouts/page.njk
 title: Suivi des Aérosols
+image: ''
+heroImage: ''
 description: Profilage LiDAR à dépolarisation double canal 355p/355s pour la classification des aérosols, poussières minérales et panaches de fumée.
-heroImage: /assets/images/pages/lidar-laser-beam.jpg
-image: /assets/images/pages/lidar-laser-beam.jpg
 ---
 
 ### Classification 3D Haute Résolution des Aérosols

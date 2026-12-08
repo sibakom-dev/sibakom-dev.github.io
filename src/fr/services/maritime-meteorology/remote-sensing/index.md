@@ -1,9 +1,9 @@
 ---
 layout: layouts/page.njk
 title: Télédétection Maritime par Satellite
+image: ''
+heroImage: ''
 description: Océanographie spatiale, vents et houles par radar SAR, altimétrie des anomalies du niveau marin et surveillance côtière avec CLS.
-heroImage: /assets/images/pages/ocean-buoy.jpg
-image: /assets/images/pages/ocean-buoy.jpg
 ---
 
 ### Surveillance Océanique & Côtière depuis l'Orbite

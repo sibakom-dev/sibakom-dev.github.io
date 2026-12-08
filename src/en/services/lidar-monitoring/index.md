@@ -1,9 +1,9 @@
 ---
 layout: layouts/page.njk
 title: 3D LiDAR Monitoring
+image: ''
+heroImage: ''
 description: Raymetrics eye-safe 355 nm 3D scanning depolarization LiDAR systems for volcanic ash detection, urban air quality profiling, and aerosol analytics.
-heroImage: /assets/images/pages/lidar-laser-beam.jpg
-image: /assets/images/pages/lidar-laser-beam.jpg
 ---
 
 Light Detection and Ranging (LiDAR) represents the frontier of atmospheric profiling. Partnering with technologies from Raymetrics, SIBAKOM provides 3D scanning solutions to track invisible atmospheric hazards in real time.

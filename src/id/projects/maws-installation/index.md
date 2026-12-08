@@ -5,8 +5,8 @@ tag: Meteorologi Maritim
 client: Berbagai Instansi
 location: Berbagai Lokasi di Indonesia
 technology: Marine Automatic Weather Stations (MAWS)
-heroImage: /assets/images/MAWS.jpeg
 image: /assets/images/MAWS.jpeg
+heroImage: /assets/images/MAWS.jpeg
 description: Pemasangan dan integrasi telemetri Marine Automatic Weather Stations (MAWS) di berbagai pelabuhan strategis dan koridor pesisir Indonesia.
 ---
 
@@ -26,5 +26,4 @@ SIBAKOM merancang dan memasang jaringan _Marine Automatic Weather Stations_ (MAW
 <div class="grid grid-3 gap-sm" style="margin-top: 24px;">
   <img src="/assets/images/MAWS.jpeg" alt="Instalasi MAWS Pesisir" style="border-radius: 8px; width: 100%; height: 200px; object-fit: cover;">
   <img src="/assets/images/MAWS 1.png" alt="Unit Telemetri MAWS" style="border-radius: 8px; width: 100%; height: 200px; object-fit: cover;">
-  <img src="/assets/images/pages/ocean-buoy.jpg" alt="Integrasi Sensor Observasi Maritim" style="border-radius: 8px; width: 100%; height: 200px; object-fit: cover;">
 </div>

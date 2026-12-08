@@ -1,9 +1,9 @@
 ---
 layout: layouts/page.njk
 title: Analitik Kelautan Presisi (Precision Analytics)
+image: ''
+heroImage: ''
 description: Pemodelan gelombang terkopel laut-atmosfer, optimasi rute kapal, peringatan badai lepas pantai, dan simulasi lintasan tumpahan minyak.
-heroImage: /assets/images/pages/ocean-buoy.jpg
-image: /assets/images/pages/ocean-buoy.jpg
 ---
 
 ### Kecerdasan Kelautan Siap Tindak untuk Keselamatan Pelayaran

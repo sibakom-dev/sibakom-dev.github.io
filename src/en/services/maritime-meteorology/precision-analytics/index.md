@@ -1,9 +1,9 @@
 ---
 layout: layouts/page.njk
 title: Precision Analytics
+image: ''
+heroImage: ''
 description: Coupled ocean-atmosphere wave modeling, vessel routing optimization, offshore squall alerts, and oil spill trajectory forecasting.
-heroImage: /assets/images/pages/ocean-buoy.jpg
-image: /assets/images/pages/ocean-buoy.jpg
 ---
 
 ### Actionable Ocean Intelligence for Safer Maritime Operations

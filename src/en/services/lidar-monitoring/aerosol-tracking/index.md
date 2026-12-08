@@ -1,9 +1,9 @@
 ---
 layout: layouts/page.njk
 title: Aerosol Tracking
+image: ''
+heroImage: ''
 description: Dual-channel 355p/355s depolarization LiDAR profiling for classifying atmospheric aerosols, mineral dust, biomass smoke, and haze events.
-heroImage: /assets/images/pages/lidar-laser-beam.jpg
-image: /assets/images/pages/lidar-laser-beam.jpg
 ---
 
 ### High-Resolution 3D Aerosol Classification & Optical Profiling

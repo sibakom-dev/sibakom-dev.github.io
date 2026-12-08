@@ -1,9 +1,9 @@
 ---
 layout: layouts/page.njk
 title: Sistem Penginderaan Jauh Maritim (Remote Sensing)
+image: ''
+heroImage: ''
 description: Oseanografi satelit, pemantauan angin dan gelombang permukaan laut berbasis SAR, anomali tinggi muka laut, dan deteksi banjir pesisir.
-heroImage: /assets/images/pages/ocean-buoy.jpg
-image: /assets/images/pages/ocean-buoy.jpg
 ---
 
 ### Pemantauan Laut & Pesisir Berbasis Satelit di Seluruh Nusantara
