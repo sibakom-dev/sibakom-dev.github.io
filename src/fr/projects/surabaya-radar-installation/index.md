@@ -5,8 +5,8 @@ tag: Radar Météorologique
 client: BMKG
 location: Surabaya, Java Oriental
 technology: Radar Bande C, Double Polarisation
-image: ''
-heroImage: ''
+image: /assets/images/radar surabaya 3.jpeg
+heroImage: /assets/images/WhatsApp Image 2026-06-03 at 11.50.55 AM (1).jpeg
 description: Déploiement d'un radar météorologique Bande C à double polarisation à Surabaya pour étendre la couverture de la BMKG.
 sections: []
 grid_cards: []

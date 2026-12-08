@@ -5,8 +5,8 @@ tag: Radar Cuaca
 client: BMKG
 location: Surabaya, Jawa Timur
 technology: Radar Cuaca C-Band, Dual-Polarisasi
-image: ''
-heroImage: ''
+image: /assets/images/radar surabaya 3.jpeg
+heroImage: /assets/images/WhatsApp Image 2026-06-03 at 11.50.55 AM (1).jpeg
 description: Penerapan radar cuaca C-Band dual-polarisasi mutakhir di Surabaya untuk memperluas cakupan peringatan dini BMKG di Jawa Timur.
 sections: []
 grid_cards: []
