@@ -1,9 +1,11 @@
 ---
 layout: layouts/page.njk
 title: Model NWP Kustom
+image: ''
+heroImage: ''
 description: Downscaling WRF resolusi tinggi 1–3 km, asimilasi data 3DVAR/4DVAR, dan klaster Prakiraan Cuaca Numerik terkopel laut-atmosfer.
-heroImage: /assets/images/pages/weather-supercomputer.jpg
-image: /assets/images/pages/weather-supercomputer.jpg
+sections: []
+grid_cards: []
 ---
 
 Model cuaca global sering kali melewatkan fenomena lokal di wilayah kepulauan yang kompleks. SIBAKOM merancang klaster _Numerical Weather Prediction_ (NWP) kustom yang menurunkan skala data global menjadi prakiraan hiper-lokal dengan akurasi tinggi.

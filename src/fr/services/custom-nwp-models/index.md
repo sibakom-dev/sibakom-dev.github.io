@@ -1,9 +1,11 @@
 ---
 layout: layouts/page.njk
 title: Modèles NWP Personnalisés
+image: ''
+heroImage: ''
 description: Descente d'échelle WRF haute résolution 1–3 km, assimilation de données 3DVAR/4DVAR et grappes de prévision numérique couplées océan-atmosphère.
-heroImage: /assets/images/pages/weather-supercomputer.jpg
-image: /assets/images/pages/weather-supercomputer.jpg
+sections: []
+grid_cards: []
 ---
 
 Les modèles météorologiques globaux négligent souvent les phénomènes locaux des archipels complexes. SIBAKOM conçoit des grappes de Prévision Numérique du Temps (NWP) sur mesure pour affiner les données mondiales en prévisions hyper-locales de haute précision.

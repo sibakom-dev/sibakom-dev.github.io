@@ -1,9 +1,11 @@
 ---
 layout: layouts/page.njk
 title: Custom NWP Models
+image: ''
+heroImage: ''
 description: High-resolution 1–3 km WRF downscaling, 3DVAR/4DVAR data assimilation, and coupled ocean-atmosphere Numerical Weather Prediction clusters.
-heroImage: /assets/images/pages/weather-supercomputer.jpg
-image: /assets/images/pages/weather-supercomputer.jpg
+sections: []
+grid_cards: []
 ---
 
 Global weather models often miss localized phenomena in complex archipelagic terrains. SIBAKOM engineers custom Numerical Weather Prediction (NWP) clusters that downscale global datasets into hyper-localized, highly accurate forecasts.
