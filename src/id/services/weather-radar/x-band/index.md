@@ -1,9 +1,11 @@
 ---
 layout: layouts/page.njk
 title: Radar X-Band
+image: /assets/images/Baron X band.jpg
+heroImage: /assets/images/Baron X band.jpg
 description: Radar cuaca kompak beresolusi tinggi 8–12 GHz untuk hidrologi perkotaan, bandara, dan pengisian celah pegunungan hingga 100 km.
-heroImage: /assets/images/pages/x-band-radar.jpg
-image: /assets/images/pages/x-band-radar.jpg
+sections: []
+grid_cards: []
 ---
 
 ### Resolusi Ultra-Tinggi untuk Perkotaan & Pengisian Celah Jaringan

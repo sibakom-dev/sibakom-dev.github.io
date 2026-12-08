@@ -1,9 +1,11 @@
 ---
 layout: layouts/page.njk
 title: Radar Bande X
+image: /assets/images/Baron X band.jpg
+heroImage: /assets/images/Baron X band.jpg
 description: Radar météorologique compact haute résolution 8–12 GHz pour l'hydrologie urbaine, les aéroports et le comblement de zones d'ombre jusqu'à 100 km.
-heroImage: /assets/images/pages/x-band-radar.jpg
-image: /assets/images/pages/x-band-radar.jpg
+sections: []
+grid_cards: []
 ---
 
 ### Haute Résolution Urbaine & Comblement des Zones d'Ombre

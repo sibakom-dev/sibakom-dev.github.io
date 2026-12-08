@@ -1,9 +1,11 @@
 ---
 layout: layouts/page.njk
 title: X-Band Radar
+image: /assets/images/Baron X band.jpg
+heroImage: /assets/images/Baron X band.jpg
 description: High-resolution 8–12 GHz compact weather radar for urban hydrology, airport terminals, and mountainous gap-filling up to 100 km.
-heroImage: /assets/images/pages/x-band-radar.jpg
-image: /assets/images/pages/x-band-radar.jpg
+sections: []
+grid_cards: []
 ---
 
 ### High-Resolution Gap-Filling & Urban Hydrology
