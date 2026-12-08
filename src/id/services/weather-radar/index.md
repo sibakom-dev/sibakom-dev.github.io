@@ -1,9 +1,11 @@
 ---
 layout: layouts/page.njk
 title: Radar Cuaca (Weather Radar)
+image: ''
+heroImage: ''
 description: Sistem radar cuaca Doppler dual-polarisasi S-Band, C-Band, dan X-Band untuk deteksi peringatan dini dan estimasi curah hujan tropis.
-heroImage: /assets/images/pages/weather-radar-dome.jpg
-image: /assets/images/pages/weather-radar-dome.jpg
+sections: []
+grid_cards: []
 ---
 
 Solusi radar cuaca kami menyediakan perangkat lengkap bagi para prakirawan untuk deteksi peringatan dini, _Quantitative Precipitation Estimation_ (QPE), dan pelacakan sel badai. Mengacu pada standar terdepan dari Baron Weather, kami menghadirkan kualitas data tanpa kompromi di wilayah tropis.

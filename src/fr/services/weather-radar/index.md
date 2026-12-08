@@ -1,9 +1,11 @@
 ---
 layout: layouts/page.njk
 title: Radars Météorologiques
+image: ''
+heroImage: ''
 description: Radars météorologiques Doppler à double polarisation en bandes S, C et X pour l'alerte précoce et l'estimation des précipitations tropicales.
-heroImage: /assets/images/pages/weather-radar-dome.jpg
-image: /assets/images/pages/weather-radar-dome.jpg
+sections: []
+grid_cards: []
 ---
 
 Nos solutions de radar météorologique offrent aux prévisionnistes des outils de référence pour l'alerte précoce, l'estimation quantitative des précipitations (QPE) et le suivi des cellules orageuses, inspirés des standards Baron Weather.

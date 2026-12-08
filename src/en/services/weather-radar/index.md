@@ -1,9 +1,11 @@
 ---
 layout: layouts/page.njk
 title: Weather Radar
+image: ''
+heroImage: ''
 description: Dual-polarization S-Band, C-Band, and X-Band Doppler weather radar systems engineered for tropical severe-weather detection and QPE.
-heroImage: /assets/images/pages/weather-radar-dome.jpg
-image: /assets/images/pages/weather-radar-dome.jpg
+sections: []
+grid_cards: []
 ---
 
 Our weather radar solutions provide meteorologists with the ultimate toolkit for early warning detection, Quantitative Precipitation Estimation (QPE), and storm cell tracking. Inspired by the industry-leading standards of Baron Weather, we deliver uncompromised data quality across tropical environments.
