@@ -2,7 +2,7 @@
 layout: layouts/about.njk
 title: Specialization
 description: Learn more about our specialization.
-image: /assets/images/2.png
+image: ''
 heroImage: /assets/images/Desain tanpa judul (3).png
 sections: []
 grid_cards: []
