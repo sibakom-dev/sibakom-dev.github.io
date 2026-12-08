@@ -230,11 +230,6 @@
     "content": "Revolutionizing Predictive Weather Analysis: Hyper-Local, Accurate, and Real-Time Global weather models frequently miss localized phenomena across complex archipelagic regions. SIBAKOM bridges this critical gap by engineering cutting-edge Numerical Weather Prediction (NWP) clusters specifically tailored to downscale global datasets into highly accurate, hyper-local forecasts. Why Conventional Mode..."
   },
   {
-    "title": "Custom NWP Models",
-    "url": "/en/services/custom-nwp-models/",
-    "content": "Global weather models often miss localized phenomena in complex archipelagic terrains. SIBAKOM engineers custom Numerical Weather Prediction (NWP) clusters that downscale global datasets into hyper-localized, highly accurate forecasts. WRF Downscaling We deploy optimized configurations of the Weather Research and Forecasting (WRF) model on localized High-Performance Computing (HPC) nodes, resolvin..."
-  },
-  {
     "title": "Services & Products",
     "url": "/en/services/",
     "content": ""
@@ -248,11 +243,6 @@
     "title": "Air Pollution Monitoring",
     "url": "/en/services/lidar-monitoring/air-pollution/",
     "content": "Full-Column Urban Air Quality &amp; Industrial Emission Intelligence Built on Raymetrics’ PMeye platform, SIBAKOM’s 3D Scanning LiDAR transforms raw laser backscatter signals into absolute PM2.5 and PM10 mass concentration maps across entire urban districts and heavy industrial zones. Boundary Layer &amp; Inversion Tracking: Continuously measures Planetary Boundary Layer (PBL) height and detects t..."
-  },
-  {
-    "title": "3D LiDAR Monitoring",
-    "url": "/en/services/lidar-monitoring/",
-    "content": "Light Detection and Ranging (LiDAR) represents the frontier of atmospheric profiling. Partnering with technologies from Raymetrics, SIBAKOM provides 3D scanning solutions to track invisible atmospheric hazards in real time. Volcanic Ash Detection Indonesia sits on the Ring of Fire, where aviation safety depends on rapid, precise volcanic ash tracking. Our depolarization LiDAR networks differentiat..."
   },
   {
     "title": "Volcanic Ash Dispersion",
@@ -318,11 +308,6 @@
     "title": "C-Band Radar",
     "url": "/en/services/weather-radar/c-band/",
     "content": "Balanced Regional Coverage &amp; Aviation Safety C-Band radars operate at 4–8 GHz (5 cm wavelength) and deliver an optimal balance between detection range, spatial resolution, and antenna footprint. They are ideally suited for regional monitoring across Indonesia's diverse island topography. Detection Range: Up to 250 km surveillance radius. Dual-Polarization Attenuation Correction: Advanced Baron..."
-  },
-  {
-    "title": "Weather Radar",
-    "url": "/en/services/weather-radar/",
-    "content": "Our weather radar solutions provide meteorologists with the ultimate toolkit for early warning detection, Quantitative Precipitation Estimation (QPE), and storm cell tracking. Inspired by the industry-leading standards of Baron Weather, we deliver uncompromised data quality across tropical environments. Dual-Polarization Precision SIBAKOM deploys state-of-the-art dual-polarization technology. By t..."
   },
   {
     "title": "S-Band Radar",
@@ -485,11 +470,6 @@
     "content": "Révolutionner l'Analyse Prédictive Météorologique : Hyper-Locale, Précise et en Temps Réel Les modèles météorologiques mondiaux passent souvent à côté des phénomènes locaux dans les régions archipélagiques complexes. SIBAKOM comble cette lacune critique en concevant des grappes de Prévision Numérique du Temps (NWP) de pointe spécialement adaptées pour affiner ( downscale ) les données mondiales en..."
   },
   {
-    "title": "Modèles NWP Personnalisés",
-    "url": "/fr/services/custom-nwp-models/",
-    "content": "Les modèles météorologiques globaux négligent souvent les phénomènes locaux des archipels complexes. SIBAKOM conçoit des grappes de Prévision Numérique du Temps (NWP) sur mesure pour affiner les données mondiales en prévisions hyper-locales de haute précision. Descente d'Échelle WRF Nous déployons le modèle WRF optimisé sur des nœuds HPC locaux avec une maille fine de 1 km à 3 km : Capture des zon..."
-  },
-  {
     "title": "Services & Products",
     "url": "/fr/services/",
     "content": ""
@@ -503,11 +483,6 @@
     "title": "Surveillance de la Pollution de l'Air",
     "url": "/fr/services/lidar-monitoring/air-pollution/",
     "content": "Intelligence Atmosphérique Urbaine &amp; Conformité Industrielle Basé sur la plateforme PMeye de Raymetrics, le LiDAR 3D de SIBAKOM convertit les signaux laser en cartes absolues de concentration PM2.5 et PM10 : Suivi de la Couche Limite (PBL) : Détection des couches d'inversion piégeant le smog urbain. Surveillance Industrielle Sectorielle : Contrôle à distance jusqu'à 1 km des sites industriels,..."
-  },
-  {
-    "title": "Surveillance LiDAR 3D",
-    "url": "/fr/services/lidar-monitoring/",
-    "content": "La télédétection par laser (LiDAR) représente l'avant-garde du profilage atmosphérique. En partenariat avec Raymetrics, SIBAKOM déploie des solutions de balayage 3D pour suivre les risques atmosphériques invisibles en temps réel. Détection des Cendres Volcaniques Sur la Ceinture de Feu, nos réseaux LiDAR à dépolarisation distinguent instantanément les nuages d'eau des particules abrasives de cendr..."
   },
   {
     "title": "Dispersion des Cendres Volcaniques",
@@ -573,11 +548,6 @@
     "title": "Radar Bande C",
     "url": "/fr/services/weather-radar/c-band/",
     "content": "Couverture Régionale Optimale &amp; Sécurité Aérienne Les radars en bande C fonctionnent entre 4 et 8 GHz et offrent un compromis idéal entre portée, résolution spatiale et taille d'antenne pour les reliefs topographiques complexes. Portée : Jusqu'à 250 km. Correction d'Atténuation Double Polarisation : Algorithmes avancés garantissant la précision sous fortes pluies. Idéal Pour : Surveillance rég..."
-  },
-  {
-    "title": "Radars Météorologiques",
-    "url": "/fr/services/weather-radar/",
-    "content": "Nos solutions de radar météorologique offrent aux prévisionnistes des outils de référence pour l'alerte précoce, l'estimation quantitative des précipitations (QPE) et le suivi des cellules orageuses, inspirés des standards Baron Weather. Précision à Double Polarisation En émettant simultanément des impulsions horizontales et verticales, nos radars déterminent avec exactitude la forme, la taille et..."
   },
   {
     "title": "Radar Bande S",
@@ -740,11 +710,6 @@
     "content": "Merevolusi Analisis Prediktif Cuaca: Hiper-Lokal, Akurat, dan Real-Time Model cuaca global sering kali melewatkan fenomena lokal di wilayah kepulauan yang kompleks. SIBAKOM menjembatani celah kritis ini dengan merancang klaster Numerical Weather Prediction (NWP / Prediksi Cuaca Numerik) mutakhir yang disesuaikan secara khusus untuk memperkecil skala ( downscale ) data global menjadi prakiraan hipe..."
   },
   {
-    "title": "Model NWP Kustom",
-    "url": "/id/services/custom-nwp-models/",
-    "content": "Model cuaca global sering kali melewatkan fenomena lokal di wilayah kepulauan yang kompleks. SIBAKOM merancang klaster Numerical Weather Prediction (NWP) kustom yang menurunkan skala data global menjadi prakiraan hiper-lokal dengan akurasi tinggi. Downscaling WRF Resolusi Tinggi Kami menerapkan konfigurasi model Weather Research and Forecasting (WRF) yang dioptimalkan pada klaster High-Performance..."
-  },
-  {
     "title": "Services & Products",
     "url": "/id/services/",
     "content": ""
@@ -758,11 +723,6 @@
     "title": "Pemantauan Polusi Udara",
     "url": "/id/services/lidar-monitoring/air-pollution/",
     "content": "Kecerdasan Kualitas Udara Perkotaan &amp; Emisi Industri Menyeluruh Dibangun di atas platform PMeye dari Raymetrics, Pemindaian LiDAR 3D SIBAKOM mengubah sinyal hamburan balik laser menjadi peta konsentrasi massa absolut PM2.5 dan PM10 di kawasan perkotaan maupun kompleks industri berat. Pelacakan Lapisan Batas &amp; Inversi: Memantau ketinggian Lapisan Batas Planet (PBL) secara kontinu dan mendet..."
-  },
-  {
-    "title": "Pemantauan LiDAR 3D",
-    "url": "/id/services/lidar-monitoring/",
-    "content": "Light Detection and Ranging (LiDAR) merupakan garis depan teknologi pemprofilan atmosfer. Bermitra dengan teknologi Raymetrics, SIBAKOM menghadirkan solusi pemindaian 3D untuk melacak bahaya atmosfer secara real-time . Deteksi Abu Vulkanik Indonesia berada di jalur Cincin Api, di mana keselamatan penerbangan sangat bergantung pada pelacakan abu vulkanik yang presisi. Jaringan LiDAR depolarisasi ka..."
   },
   {
     "title": "Dispersi Abu Vulkanik",
@@ -828,11 +788,6 @@
     "title": "Radar C-Band",
     "url": "/id/services/weather-radar/c-band/",
     "content": "Cakupan Regional Seimbang &amp; Keselamatan Penerbangan Radar C-Band beroperasi pada frekuensi 4–8 GHz (panjang gelombang 5 cm) dan menawarkan keseimbangan optimal antara jangkauan deteksi, resolusi spasial, serta ukuran infrastruktur antena. Sistem ini sangat sesuai untuk pemantauan regional di medan topografi kepulauan yang kompleks. Jangkauan Deteksi: Radius pengamatan hingga 250 km. Koreksi At..."
-  },
-  {
-    "title": "Radar Cuaca (Weather Radar)",
-    "url": "/id/services/weather-radar/",
-    "content": "Solusi radar cuaca kami menyediakan perangkat lengkap bagi para prakirawan untuk deteksi peringatan dini, Quantitative Precipitation Estimation (QPE), dan pelacakan sel badai. Mengacu pada standar terdepan dari Baron Weather, kami menghadirkan kualitas data tanpa kompromi di wilayah tropis. Presisi Dual-Polarisasi SIBAKOM menerapkan teknologi dual-polarisasi mutakhir. Dengan memancarkan gelombang..."
   },
   {
     "title": "Radar S-Band",
