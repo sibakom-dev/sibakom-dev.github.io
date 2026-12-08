@@ -5,8 +5,8 @@ tag: Systèmes de Diffusion
 client: BMKG
 location: Jakarta
 technology: Studio Virtuel, Graphismes Météo Baron Lynx
-heroImage: /assets/images/pages/broadcast-studio-green-screen.jpg
-image: /assets/images/pages/broadcast-studio-green-screen.jpg
+image: ''
+heroImage: ''
 description: Studio de diffusion météorologique clé en main intégrant incrustation virtuelle sur fond vert et visualisation temps réel Baron Lynx pour la BMKG à Jakarta.
 ---
 
@@ -24,7 +24,6 @@ SIBAKOM a livré un studio de diffusion météorologique clé en main (_Meteorol
 ### Galerie du Projet
 
 <div class="grid grid-3 gap-sm" style="margin-top: 24px;">
-  <img src="/assets/images/pages/broadcast-studio-green-screen.jpg" alt="Studio Virtuel de Diffusion Météorologique" style="border-radius: 8px; width: 100%; height: 200px; object-fit: cover;">
   <img src="/assets/images/20241128_112259.jpg" alt="Régie et Configuration de Production" style="border-radius: 8px; width: 100%; height: 200px; object-fit: cover;">
   <img src="/assets/images/H12.png" alt="Visualisation Météo Baron Lynx en Temps Réel" style="border-radius: 8px; width: 100%; height: 200px; object-fit: cover;">
 </div>

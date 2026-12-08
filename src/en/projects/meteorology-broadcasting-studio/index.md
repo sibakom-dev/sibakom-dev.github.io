@@ -5,8 +5,8 @@ tag: Broadcast Systems
 client: BMKG
 location: Jakarta
 technology: Virtual Studio, Baron Lynx Weather Graphics
-heroImage: /assets/images/pages/broadcast-studio-green-screen.jpg
-image: /assets/images/pages/broadcast-studio-green-screen.jpg
+image: ''
+heroImage: ''
 description: Turnkey meteorological broadcast studio featuring virtual green-screen rendering and real-time Baron Lynx weather visualization for BMKG Jakarta.
 ---
 
@@ -24,7 +24,6 @@ SIBAKOM delivered a turnkey Meteorology Broadcasting Studio (MBS) for BMKG in Ja
 ### Project Gallery
 
 <div class="grid grid-3 gap-sm" style="margin-top: 24px;">
-  <img src="/assets/images/pages/broadcast-studio-green-screen.jpg" alt="Virtual Meteorology Broadcast Studio" style="border-radius: 8px; width: 100%; height: 200px; object-fit: cover;">
   <img src="/assets/images/20241128_112259.jpg" alt="Studio Control and Production Setup" style="border-radius: 8px; width: 100%; height: 200px; object-fit: cover;">
   <img src="/assets/images/H12.png" alt="Real-time Weather Broadcast Graphics" style="border-radius: 8px; width: 100%; height: 200px; object-fit: cover;">
 </div>

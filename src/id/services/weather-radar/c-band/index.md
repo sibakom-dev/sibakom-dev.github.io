@@ -1,9 +1,9 @@
 ---
 layout: layouts/page.njk
 title: Radar C-Band
+image: ''
+heroImage: ''
 description: Radar cuaca regional 4–8 GHz dengan keseimbangan optimal antara jangkauan 250 km, resolusi tinggi, dan ukuran antena.
-heroImage: /assets/images/pages/c-band-radar.jpg
-image: /assets/images/pages/c-band-radar.jpg
 ---
 
 ### Cakupan Regional Seimbang & Keselamatan Penerbangan

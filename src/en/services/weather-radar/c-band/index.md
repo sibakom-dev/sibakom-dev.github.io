@@ -1,9 +1,9 @@
 ---
 layout: layouts/page.njk
 title: C-Band Radar
+image: ''
+heroImage: ''
 description: Regional 4–8 GHz dual-polarization weather radar delivering an optimal balance of 250 km coverage, resolution, and deployment footprint.
-heroImage: /assets/images/pages/c-band-radar.jpg
-image: /assets/images/pages/c-band-radar.jpg
 ---
 
 ### Balanced Regional Coverage & Aviation Safety

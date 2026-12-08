@@ -1,9 +1,9 @@
 ---
 layout: layouts/page.njk
 title: Radar Bande C
+image: ''
+heroImage: ''
 description: Radar météorologique régional 4–8 GHz offrant un équilibre optimal entre portée de 250 km, résolution et encombrement.
-heroImage: /assets/images/pages/c-band-radar.jpg
-image: /assets/images/pages/c-band-radar.jpg
 ---
 
 ### Couverture Régionale Optimale & Sécurité Aérienne
