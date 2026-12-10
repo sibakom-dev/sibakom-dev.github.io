@@ -5,9 +5,11 @@ tag: Infrastructure
 client: BMKG
 location: Jakarta
 technology: Refroidissement de Précision, Extinction Gaz Propre, Serveurs HPC
-heroImage: /assets/images/pages/data-center-racks.jpg
-image: /assets/images/pages/data-center-racks.jpg
+image: /assets/images/chiller terbaru.png
+heroImage: /assets/images/foto paling terbaru dari chiller.jpeg
 description: Modernisation du centre de données météorologique avec refroidissement N+1, extinction FM-200 et baies haute densité.
+sections: []
+grid_cards: []
 ---
 
 ### Aperçu du Projet

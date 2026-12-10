@@ -5,9 +5,11 @@ tag: Infrastruktur
 client: BMKG
 location: Jakarta
 technology: Pendinginan Presisi, Proteksi Kebakaran Agen Bersih, Server HPC
-heroImage: /assets/images/pages/data-center-racks.jpg
-image: /assets/images/pages/data-center-racks.jpg
+image: /assets/images/chiller terbaru.png
+heroImage: /assets/images/foto paling terbaru dari chiller.jpeg
 description: Modernisasi infrastruktur pusat data meteorologi dengan sistem pendingin presisi N+1, pemadam FM-200, dan rak server berdensitas tinggi.
+sections: []
+grid_cards: []
 ---
 
 ### Ringkasan Proyek

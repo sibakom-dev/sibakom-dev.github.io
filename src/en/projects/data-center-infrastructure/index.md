@@ -5,9 +5,11 @@ tag: Infrastructure
 client: BMKG
 location: Jakarta
 technology: Precision Cooling, Clean-Agent Fire Protection, HPC Servers
-heroImage: /assets/images/pages/data-center-racks.jpg
-image: /assets/images/pages/data-center-racks.jpg
+image: /assets/images/chiller terbaru.png
+heroImage: /assets/images/foto paling terbaru dari chiller.jpeg
 description: Mission-critical meteorological data center upgrade featuring N+1 precision cooling, FM-200 fire suppression, and high-density server racks.
+sections: []
+grid_cards: []
 ---
 
 ### Project Overview
